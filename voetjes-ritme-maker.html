@@ -1,0 +1,2313 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voetjes Ritme Maker</title>
+<style>
+@font-face { font-family: Lilita; src: url(data:font/woff2;base64,d09GMgABAAAAACiUAA8AAAAAXfQAACg7AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbhFIcGAZgAIE8EQgKgaQMgYJpC4MqAAE2AiQDhlAEIAWDJAcgDAcboUqzooayXk5FUTUpF/9lgm3M7pW6YR+T4IIYKgixjIzWQ1n05yNkOY0pnPzcfz/dJO34/ghpTOzw/Db/DyC0wOUCCi0goAIiRmIRKgYoYs/Kmbl06aKfy3Lu6ZxTl65cvpouX6zb1d+X5/s/zDvvr8jSLlCQSqcEvFSBqjkBjsUqWEBjpQ/4Hwfb9snyRBKLOJVQI+jeT99Um5GKM/GhwHKBDCGC3R1bm1RxdT3nqmN4L/l7r/0TGFqWZFmmANkBoIVj+Pg5i+XSIgMN7B4bIgbn9vi3bfB+dO8DNzXuehqdZ7GVyMVA4nbO6Zw3/zbV9b5RCiBsybAVpoztsHbrMJ3+6RT/Ayu64EmWgU8KSLJDUkj/dHn294X+O4WnjGWUwrKLckgFgg347d0AYOrU7FsB51bNpsiGTtPlKqNKjnePMddj49ckkmOkKFNFBfSbDCAAQAJARUK4OP5+ZAAQ8FGA2FmrqwA4dgAA8cK7vVVTIwGSQxCRGMIlUQp/+MgBiPsarUN1oFqqrjSFAx/sVUMMRhDIRMhQoESFBxq88cWPACIkkBauXwpeeIa4ZpzNEiBBS1zARiBZS9uNvQrefpsBjiL7Tp7CwP+WxIdSEkqV09EQzeK2I5UjjTllgSMLYASRo+N2Y0aWCkoAsoogEaUSVCA8fSloItbcFlAnEA4VQYRe/hGFK0jvwACMIBJYQAJK0wEV2OAGbBdUtcUdgczu4tGsS0k8gaRg8t5SVNECCAGMSDsw1Q1fRwEJBU45JYMABHGmFG1uLYDiDXYyP1CRkoHSUtCeaJs+ACNGIfAutFVbajhNor1heEfQd0d+qpQepfJhNZAJkw+866w9tRwaQN5mEQC6sP0gXmj4DiB9lcwEkJWaiIdleSdYQSjCBw21vp0BqDP/hOVogPjOqCgUApAI5WPpoCB629mrShHy3Y3RwUFTCI+yZix38s+cLmQL+UKRUCoMEOrj0Fwkok3NACBkmz65MGEsLHQUck/g/2XBfn1qJ7dk5f8fPVu/EcPq+hW8q+Vu3y4BhC8WYxE9BSVvwoa4tiGObOxPN+GrHLUIicjT6UdBQ0K0RGIAKaG4eJJLwskjXCA8AA8kISTzyJAMPXVcyG2HY7l8dlAQGfUN7LByOCweSELUt0ZIASielAgio+S3jTCfG9nEmm5IhxRg/k2UWQoUclhaLmW3MgwHUNg334v6x7FSXklrIMwScdMu2TJMRvfVoln1YRZLjIUKKhwr/0w31FNTNsI24px7r7yaKt0BM1R6G5C02uhx1Yy2HbjecmN3CMn7oN/MF6XMze4DRBwDPgci92tabuEKPFP774KLnv33mhFRaV1CH4wwQQF+Hds8udqeeumBfmVXtBJgVZWhtACBESYApJqPObwlLx60DNUepwiLUSQRYRZwWOaY42K9IjDi+H2GspoCkRK6KEJAYp0hJKwAv2w8anYcSShyZCo1o1lvn6vmw5iJDb16GQPY1fQP27KiNUAyjSz2JiQq7WcENOcpUZUOLujnlhO/eSiQRyksaP4epwoQ61aWlVfUOv6CUU+sfp5F7BuMazy0pLllrNGySfrmnUgVYrwMdkNOa3c54fsCvFiwXmDfYpaAskoUpQwCiWtKSd+WgcTQSOzX8cI+rM8XYRrWyat/8sGjAEMbScAAD/6FeK+8WdI8rQCxA3lF04uY7EriONUEaG4LNQuYah0RfMhcFfYJ7VndkPpA8zGJvfI4/a7rJ3BuaqZP81gl7nnCt/M3y4qagkMZ/6DB/muJ0GAw8qCe4VzIwwKaLfuDjXlFCcfKU7WOSRO0ViWOatvpbStxvNKYE8aAJrep1hykoqYiJvu0lthW0i0VU2JhWd00uec32QkQqYF79zaQlMjiZyWOj5EDP85TYpwysx8cCtk/6P3RA59DDLJ6WNQiiZ8d0MmKaJhAzoeYDCXW6Wbz+dd7MdmnmdvtWeYTOGwwHNX3NN/Bk+sVHZXY1sZ3JCraqC/B0lmUouB7DMq6kNX861KqeoBJtxSy6LCklePaamVpds1t2VzEUHPc5wcSlZWvyyjqrnFF1g2tf18g8a1zM7vb8Tw15+GDc5qzeUoUpauUP88sT+tJfctpd9DbOebvh3N8QaJz02Bd0atgXzA+P3jjqqKZloUi1PB3Z8HlbXhUb7LE4k0su9cy/Y/HhiFm2QUYOk0Jh4Lo6p/kED1dBbbJ8zQ+gkkTGD3DcSMy2gyGEmnr+ZdZpLDDVQ8nPhR/XC0q+wYoHUCrLVB0O3H24j00qQDWPB5MjkoMFHkCGnhLId6TJu9V0Jw0pW9Qk6MCMIuTMoPviX3gfVU76kdg3fLNH0p1+TSW9MCk+4VmieMODJwR/kc1BRVPKvLAX3AjWeJzTq08FOodo2Awsy8OTlDkRqCgOcTHquuF+ZgRnpd6GOZNICnH6AYGpUTud57mPQI2fqCswRt63gnRXva6GTOpAN5Zqt5+V/hbZnAwQoHZshBa4oZ+ve6aMFFFL/fiCx/phlsu1vi+UhGNyxPq92MwbBvTbTeM5AhoHhCREAkaUOuvCxYi0afjFMTaO6D57Mayaq1Od9Sa+jWkLj/yDZLp9jwlfmbwqPXkCxnU7Mc73L5HqFvPtwAgRlTlPqqjyGKQnfA90YaIeoAoQ5420mSE5gt4XrlI7yBCr7JfvFkWBP9ihe11vqP3QGkW2t0L79JkR0XfgVRNxcea1G/X7zdd1qGSgki5u/skYFGhMjY26ZHsEoKC4RDXMZw3h6yXmncDGcUjWip8RmYEyqkuxuzNr/WCRKZIVksc/+mAlMSaHXiKmtLt3dZxtT5oynGo7R2FF+VlJ+i0IOmmi/Cql+zcR4B9xdoFrC1T63Upr7ozCjWze0S7ZpODj2GccP8s9rmfwgMkn8VvnISFcVP46aDRlpS4EOdoEM+Aio3y07j8vSHqGnrsBC3+jZGZ6k9OUeIVzXZBYPfKPYptd9gXQvOwx9csLjZdDE4YbzuuKrJhgJNSUQZZiFMTYifJcSkmCpwclGhA8xT2IXZ3egmsKkDj4UWy+jydzXmHJp7S/NI1YWgcD0k8pGC/LRYJGOYpspq9G5WyVQrGNG8pxYchjYpqQmh2FbXGQRe1qQBebFxRHeSA3idqAYodaVfneiVO8TVLedwlAZMqnJRF46HoBpsi7qjjjYCyPHsTJta3jMY8YcUl6amJsfkLBc0PnpZLfnUGtT9mfNxiWVtNOIJRMOKEpymELIJy8yKckP1+xH7qCS97oFlEIJANvnpeLj72HuV7bv8QPB0LMVwQAr8Dxs62Q7jjGNR8a0BQsA+hVfODKqxPSXbvhae6EHE8XYNJhT7Ppuyt5o1IRM0jMRoGUqU3RCc3RRgdeXFzYNDuvlgBBm6NTTonIBrJx8RwC4uo9SCmIpjgjhVobW7QQCdEvjikaHbsIXOoW2TR4ZZ6QmzCmP09/AuDsFlTuqh9MYyELpjX8mWDHE1okDSBxBseFbdd5Lht6MS9tapLMo7CwFIs43XOMTLKmAhsy3hXUaJePyolXm4tYvLOX9mkNHAJqdv56GfPpQ3S88nClHYU9zyWEnc/XKOnOO4LAZsKAmLli0LA4drEPN2XmHxgqpcx+USzr0/NKGm+JGBpTZGigPJfQtkQQkcKyIcNjCTpxTUfvMbG6npxY8nABWWtoDlwEBwKjQe27FLe1JjaWJ3ei8nu9EEbVawXe3sTvXKguFzyCCzTDNm7tN3KU30kaS7jGqeIg4Mctx/wNlPigQGIWZdgpV0YqlHin7Ds3JTZoOhbarLhRo3zNxd3aqbZZnQ6WiOpYhnE/flsRFsFUVKUqJiBWKvcDlacfhM4n+wJBF57zI/qrMYdbM648DdlZggYdBlJtrHS33m4a1GYD+/XEtWEc1CyFB+edVNFhhVuZeqYPMOPxvnSQ4omFxND0xEqHvO1YoqxLT4d0buiZCEFaGHiH1GkKzrqxS6087WyounODCxEZy/RWnhKFcfyAVziK3iZukD4delGQqzh5Qacb7g2MyJxNcmuSo+I3cLLXhF9AYvk4mhy4FaoWseuOei2fonUXBzBkO8J2FgZhocUZKipznWVaE4NC4h5w7KD2k1qFTC3rOaflCZq2ukLX/VTsLacArDRvLVIsbKIgEuN1WCX2ytJqX0BsfcVzS9mIhTKWjq7tHBFQtA8iHWVXdediV2A2P4r0reSH0F5p1Sckc5T2Ja03pHv6Syt6vh8BExumQOYfFt3pDRzQjdc57d0TOoSKbv5nmD/ibZqngDece4lq/JJW9WTKU9klUCq2Sq9wJogIMGxasKvcBGHEpmLZhx6cjp+nWhhIqy40ZoANPBbfMKPDKXAucSNTj9LeEXJWhMkcg0IWcToTlA0vyoxuQKVStOiFc0r7G0t/38picmOlBo3FAzAcRpMnAenEXPtH8bX4a0zfmCYD9c9w696/cR2Zl0PCJu7JTqVbRTFAmeWEqfyQKnItg4ZX2vraxkBxr6k3+cHhFzXsVQ63cRTGmkZ/rY4I5H+/yq78WvN+cTfHaulLMLjJIQLZmWdmTSYimiVpsLmLZ5M4/Xk30Kc3V7RDrzkVt/0M43Wb4YHzvVt2nx6ptAHY3vYpvWBvW0iZQpc3bpF0QZnDz9Jt3CL+Esg8Y0T0+okt9fXJX40s/TRvOKriX0+wISXHLD8SefAKy4w0+ba4cV0SU9f68OSZ8Sb1s4HzhLr4yvcpD9NtOujHZ33t45A813aDQij4+XYiJRRpnnTvkqsUqKnovktWkGtZlDRi0Jz2RY8vfYDaFxvlUuUUzY2l8NN0olnbbhPQyz4T/Nvs2E/ze/9wOS68r68D6dm3FWcQi4KfNP8x6Aui+rRbaa+PNRsm60WFZrXRgZ+VVuz7kMLNk3PTqKqaMjX1tO+IhEzaOLqcakF5hXfSyNqtfy1DKwmWv4bUJgtlKSOVFs0OomdN6fElfhA48xUYPb8xnSrOotN1nzT6EDKFJ3gBZz5/dln4jQGp4iEhWB7bag93MIh+zksTgGxK4+FyXlQ0XX57E7Ka9yBippFQfMVEbjmXbsVpO+tTKTj+5KzeN7qRP7rTAYtT9n1ZFzAWKFsv+swuINmtnMMYuORkTDB2iqqZn/rc8SCzwtudvRa8YmUDXPL1Hryd/+WYLaZMRwEc3Ebt/u4CIKNMHcD4t7ksFsuk5I6Md1yUiebKc38k1B0oPpH4B3ei/ArsnLqSqUgHmIPDlPcIf2aj/DWQv7f5Qt06LQmnUBNjrVV4uh63D5XbPMbq9mDP3rkvMAsQ8OvcEPYYTl2BLOcENmBP9aO04bGueMXaLxrNBksgX3rkSRp/AjrchsCp9xobWaeYjq8BvjtzXRklF7f7Tqjzm9PrINDXI9LezSxbIlUi9laISqqeTjc1R4rs9j0krN1zpV16hX1C9Z9XOQvmW6QVlL5e+N4pbx5wcejBlT/949ClonEAnlBjVWEqv4Leya9aFYJwUCLxo7fpIVbETN93fwcnY0WdSq6YoL0W1p1bS4xEPJZaXR1uFc93Ug8pnIdK78Efo7Zck4k5syzZZ62ZteeCssME2xx3fJrRd0z3CCeT3CeOAl73WmdT5Bc/53mBTKe4Vn26iluTJnj+DlHJNdfpSggbvY0NxU97azqTwwONgzPqLrakGeDQgVpLScPKLMn1aJ7zhAVyQgHW3Zxx4do8DVaslgqLvr74r8ATuzY4SD+q/iCe4mqOw0cyN7VvfAZQfJP2lAp+Lojs7c0beiVmPF6ojt7FziQpup2L0HaP/QDBkkTk+FJkubU2EdV/5W3EkOPCqjyrkqGz/8LeRkqEggfsoU0L0obE9UAGgYcBwoByNbu3UdrC+YGt9H29dAujFPOXqD17Cd327/3MEHjqqzNDESi//yr8xleeFRQK7hyYjEtj/3fBP5EYk9gDuNPoAEvD2viTYbu9iHBPE+3VP6T+F3ORAk4jd88lLvl8M8NA6Wb+3aQvZK2ahLjNbatXjaQR4WuQK/LAD/b6TcqDYojgv4Ysb0uX2q7+8TKvRLylFfxMJQX0zxXabp3IaXxsDnsElYf9xnAYVyOcT1yZaic4v8HUkIycd37RjkHHV2j/bwVlvQO5WiZ2dBcFNquacnqrGs3z1IAkSthHSEMdBDj8fxZYnLbhW6XBOe0O3N8a7AdaLD8IPir7k+w/xhsZeOMpLMg0qmsuPXqspkPQtp8KflkhM7IjcYJLUk2sMIL8nfhg/0/6r2nkRqDAwsyi9Mr5s98NmfvxiM7J+au1Sr618SrBUmxWpKwgsQxAD+S+fKwxm738yv8HKffqNOAfPGgAbCu5Xa1vpzXcDrbpAvYPavsclM++OXnEq9MP3eeyAvJ89GLVGX3mK9hT6pSL2OA5l4TOeaPcB6/pLru5uzOR7O3bDy76M+F+/35DtlL8+Sh80K1ho1g0ibyIkQFZkvO2W9H8W5ya2fu2AHZLt29es0GHV7JKHwy9S+z+ykdvNxiayp01/X36Mycbua/T6YK/fadkO3qtUt3bdCO7YwC8OC8GZYqTYYRVRhHU7vG9jaLZbLiTayqzLJKJZHGdS8FfFIUQXcJswu9CZf+9oNMbuBYz1jfjhPPnpxc1d+La5mVKth399ksvc5Q3r0m08xfJuZcXkEd6tBFZddWZS3Z2dv1hpcSr9/0vGceUxELOzvBTfBSPsAiksuEM7dwWzPT1HdQfTtxNNyBXdh0rIBTovgdA7iY4lRvRFjytoZpla+gJHgmsZD46IVg2xx0dqjY7Eb/OpvmNsMY7QZ+OVchN3oV0tCXX0EBxvh9kfF+Dl3HIBKJE0mXNSoT5u4bsR48PQfwUlhd9D1bdm45UBXQ43nqpxsjjeLrF39qXyho2AUbGQtIM/KHoXSRG1FHTpIK5rAdChn9jJECsOcY1A8N1bRAG6it78n/ONZ9NHkt9ZI92PEnYj75FzjXRkH5aZvYcSv6jx3Z0Ht6vbGKbcQqeJZkSFXFDo4x741LKgLxVOgy9KTryfnuWse4zHjZ9ZzMWMFyYpBBbU9+BFQqUUhKIQuU5qXwSoN0+UaolNl6Yfz1AVwqzylGmy57lIUwTFm4/j28oftQb+XOLhgq8Abf7CmzBiZsgS5CoHmq/K+zEIno9b/ERKpu3pDC1V+o1bepoKWCcYXxYj2tQqqWz6B5MVeB1yCVTl/evCZwJrt9vf1SchTBI3cSUS10bJEUEbIqA3ICF85yLiSQucuIsXhgYzCOd+z29aWN0DZRzIIEwtItngHwURj8ju8byjk0yOk9VNbfd4wcmrxFm1gQbNsaagMLEOn0BSJB3+rZzXXZWvPTRnfLAMmEM1E224t/WBCugJdxiP8tGlxctm+aoCTSyrj0Rrh+xbZK+sIj9sECXzTv7Dkrm9Ildj6F/S3YPf9E+1+NJ4/GuU27I2CvRWeZJeGuIPqjKsPT5kRp+PnOONHUN7upNLKZ74hCid1KO98VSJihtf/mXl0XllBWP78FEZQNR/gn8Cwgk0Ifo082QeXOKudyaADLWA+a9tBv068UrpiJ2Dq3+ljld/8sPTpdXcAEhIPoJBy3MsY2ZBnKaOAlY9F9a0LyE3GLCFpA73ctrhWpd5bsi1sZW3TAfy87GcspUTatDS6xd2pL19GiII8wLE30IQzjAXZuPVHNS8TZ7Uv91SRJxwln9JtO6s5taODZsD4bUrdFSVJwgo4B/R6wZP2ZWl4c1vmPbZ+gwgGf7YW0Nzd2eacSBK0DkVdANBoqF6kilzBqtFCFL/F57hACwVzmo0nf5tCJVzXxxc9LAWacfys2+Gftn4Xf+ls8XgoPmMQwKWqV5QmWaeJ5ukmIUbNyblDupQDUWT4dmcd+u0D9ySSGawBku3vp2lUbZHJlFE49+ZfZDWRr/ubgsb/34Au1J1qPd0ojoLan2nD8KbwoK+0PwS24EJ+RvlkEyYwiHd+H9LLqdk5UXlHEjrO+BDZZIMVfYDY4v4nlqoHHMKnX/swe2rX382Yufx3r9ZsP9P3UdcGPgagi8OeXXJP6A8UVOhtCh2cueN2xYnz2IrcOwSU1pafQXQBcBilmjhGDoYhZbVzl3UCFk8uSrvzd9Qu/tM6bxhkUdvsVeP5PRt2PB7vZj8bmz3s7e8XF6QVR248a+Bih8S3oaAlc5uDqAu9mCnycgLXCg9JJ8WCWpli2Xq1xdoofpEtkXgwrLdToEJpL6ieBxzklbZ8XLXpq0nwwNcYdj3JYB4fGhnNjfGX8PXCqriBkJUl05uQhMI7B7yH3Yq8zEmkXq3gxyZYKH3xcMhIr9RAyz4GHaNwQ9iV2CBOYbMsJLxxw5jfMIJphaknKmJXGXzWTGlXuu5wwiFmFHQSKAWp6IpIwM/dIxcbUWeNrHOE4O3Z2ce6//9r/SgIPsPhCM8Duo+QkIrHgvV3egxdrnKDBUEIPMYLlZBCc+hEZ7px9Y91/mTG7Lqmp/kOkDYKf6DwyD4nTs9mtXHvBSU7MwIrHB2OnlSlIPSQnjZig1gHWjE9tCydaF35qXTjhkT1cPQxQg9geLErkuFip+DdQwSNIkeGeGyubflYuSpJ9lMdC3/sRDMycAhu4j8ooW/JmTueTWK92+wP2w42s+LzObc+Fj44+lAAswKanITAxHKqUNz1UeUQcaVQ7B5yQCWhmTzuyvTQIhA1Y1O58BsW3TVNnKotdVyxgM10javZoODAptEmX81lrKckti6h1d+X2AhqalJiHwud60g20PKJ3Cn0fNZRog7qgCCB7TTxAlGiEjhNhhP2ESLYozOmvQJFuEpw35qRnVwH0O9lpdITVO06enSPrelZyrwN4vsH7tjnkPHa/5S6/q7mruuuU8sQ5NRmglPEJsYyZjPgokPLOV7U2oPl/LY8BphHLCgny3q3tZVbYsN5Vj+snEdmlWAPG22sbwL8hDrlEvNS/9g3ozHixEV2WjqEn/QVcrVi3ejgE655MBKc/9hKpERy8gRRKccljQCf/A/cu4V3kifB0rn2BrqtV8s7Ro+dr5uTToCn9n3Yu0fnPA1S9SPjd1L0OOMDtgekijz3jwMJgfMC8btN3oUgP9aUzV8eEhE9pj0xK/b72ANY7ycaW/Ab+JB2r8wdR9yU4WPRGJ4iVMEI/U1GkdQTevU88O5Q0XcYY3/68LgSEOhUcefeKuL/A9DOwHxyyKl7szQ//+Gmz6Pe8nABORJjZdTyY4cfQlqPnrLafu2I6LmLsQATlMpjrmoG2vDlAa5G4SUppSe0h60Td8fHYJBs5kcVkJdoH0Qilt3ODGkQ930KyRCHc3JE6TZZWdrGCnghuba7t0MXF6cl/JS2Ii/OdCcfH68jca2S9xWKbk282e5FHVWRPi9lrdnJc3IL6frJXkGe2RJSv1+frjWoN8JmYdw4qOhRPH59zrQ6hDq3aVgeTQ/ogJyILwyoKS9uYuhGqZpmwksO8PEq8PyyPp87TzqNk+VJlWYA0OkPDPNbtU34h7XkN0hxGqzzS+ZSyGEGsi4/JIyPWM0qFSk7vqmyI6+QwJe55q1PZ050kOa6z4l38wuUZsR4PVQbRtBnV8xHLwxWl0YIon7Mqk5rv5sY2qP1BnwyzGN2FX4x+vPS0GLBm3du48Ucq9qP29r6WtoG29l+X42F0NuEc3opXHOP4+vP2h7epOZBOEm6N7bKZw4ROYGmKQr09bHmstsTRQcUto0tFndM/R3mE6d1zm9xp0HMltovHJQ170YUg92U3898952zw/EK4YM6SzmUFcOF82Nb++9V9gZ8Whh/0jfw5X7oQLF7nIgW1J2QkHkuw/Y8zf63nRkOy79AVvMSRF47LJOWQ7CmUourOiCCkzInjBGRHd1tSl1nSdlrSlpH+zjxjPpR5yAyykfg6fEFXU7O7FlnEvWgt7JlaeVW1fG3Bif20B6z6y1zcHBPDbXp2VGpsPgpi+/FOQkUSpsgUQBTfdQXcJXBA8nKWWkBxdSRg5jHx1PdsenCzN0ESwcwNFKlVVx/G3iiOooMqKn6cI7VtT0URnuYKiPqe6OjyBDa+lxv2UneF08/uooBhOjXaXDNYUVHcS5+vl2vmMzRY2KHG0dOB9pzsvYK+wkB+DhVq6DWFYPJWJvAJzG/04TgxjjJ8tc7xrvbyV2aF+yR4sj8U34p/qKaUUjbRNPVZLLhXKKc2+DZSwb/cQrixCC7oXDZnSQFc2Ei37Tn3L7P79u9X33bwZQ0mCiPQk4I1OF3psAmWlByTdiHB6UxQ6FfgwW40pTNxH0GUfBTyXjCj+9tWdGxrQP0VlITwX31THU9JMdCGzfDjq3Pob9XSZ3/7mstQclxzH9uUuWf37EE+v3wT7tFEABhicplg0RZeZ6Fi7z9o7/m1C99507TA1GZdIkxUn7fBYuQ9ZdUL/GOtPLHbmofL+3yTJOIFMB7ZHtUWxXxGM7ASPC1+TzP12IgYKh8Tb4yw1cQKYjy/h9JrNaJdAXX17sLqHksQCNu2hHS+TaJY7fwMQzcZA4yRvCML3mJy34D66vBcJcWOjcWlMEL8DehcS142aDh4ek5UgfcaifMUUSiuHvjcSjEtL9SUdNSDt1xhfpTLQt34i+XvSl7q+beatO5/qymuEOTKPr7AgxWPy/EYLbgp6Izz0nMV3mf83YpcFoLk/T1MlnNNah0YoblNyvPdMEzobDl+KGOOj93UZkYpOSLIPBoWoKMXq2l3AEbeefM0bz9nt+wpY6ijJ0xLG6H1UmL5FsLSndrQnJS42TOsPXpQopKZHyajWMz882GN8i9jUlffjUlryJ8iyEqN7xzdupAnZdllG5zUSLdVVlVXc2VDEWyjFFVVNsq+/++D8TaEVlQUcm3cwsvzAMw05mYXHRpc6B3rmrCeKL1tT6O7JVZktvb3rQiYLYstI8MTHRmR3eby/tz9kcXs5ddCXuwI9CJrrZWg6RD9Nv1GWQzODR6hmzJoe5Q+Sv6kXwuznAVYAUffrBwTspGJxrHSdIWB/Lo1szf55NPdjz/r/+DG6PXcBsqj5Gm5KLxl+5zGhj2LVYsp6NmOWQ6jfc8/Clbi4zykii/kGK525q2crWDcIo+KL+n/u8n/OioHRaQ+UmfB3IK7dck9vlmhfM99W4srMwtfiqzFpGtRBp2gGvgWaoma3mz4reV4UuXykbnZMKNSyZcS282mi5ZC3aaffzZbYxD6xuWsfK9lPRw6N5EekZlr2HrMB+9ICdpbF39S5oDzneZvjpAoMkvyjFsPh5O973LDQ/JUyXLaz6jJaXK5JFvuKdyEaK+x80TQzKV6l3eDHCwhkjabXUBBHKlo7r2NCaL/pkiS73zefyD3rzXX9QOvmUbXJ6l4J4F80UFJYjcciGNdfK1jBFw/9m9MPxoEd8S9EWDGrr1zbqBhZFur5kzrO2QpeLZZQGZTuXl1Dl3hASk+wXHVVqod+YPPutgjh9m5uaO4tmm0ItumUAZUX9d6iN9LSRitwnErmO/Xm7nKeTeEth89hvEw6rwRg+i8Wxg9bJjkQEnbaYk9Eungshapa32AofUZ6FV2XdhU/RCzCoPt45eAMUZXHDeui4GFgFTfEMPk8LdhqVvgRDqnZHhg19Nw/bfWhaXK6B+LCKLmq5C38L5iY8t/A1SXEOMfCW7Fzbd3UFy0BpARHNbnizZgDG3Q0A9E6dFMWyAlkcRrjnxNQ0ksv8jHbd+srnsc/sS3NQLle6KTninWseHntfezOxZVkuL3sK2SWFLmfuYbSYks9qERT02SWg+JVPFU29xgRPjAf3sSyl6z8o/axYpjmLbJZ2H/SN7hoUXq/VmMQ4xjucqMsOStwbbCj7JtoUkBtquzW/88NHwj5I+G/1h2NgSWSvdkOUSyB3NCswYdVMbd5ECUV9aB+ScCV4A8Vgc2ndCSeZQdSJkYh9ee4awPC7xG26NTWPeAxUN3XaVxEqI1de9y4pmpjyFpqxyZCFvPObMWfqTsukbUkU2D0l6DIOFeXOP3GvftqKojfxPaM7EA+nPwcvB5113YuRH+x5/ZcDPdwXSfgHI6p0sVGw6RsxyoDlnkUxLWCfI6qiyL0uMRa3XcTELiTrOiIFmlMnbmgdPR+0/ONZTIwZtpUCP0Rg1XwtfplXTVtxdwHYTdJN8eZAly2YnZSqujUSJl4RHZyg2ytat9rYXg5b/ETwMX227WrArnzxmqiJcj1GC74na+X367YJL2aeYgAJQbeNIFaZvODtlDsaqajMmaYUpGxOtWz+ju954o1y70lfzFUWBqXdpBQ+kp83McHkAu5DS3Vd7JcQFy0y/1g32vQZk9Ubo47cJX+v9coCR01Pas2VxCToAAiHPi5G1lGSX33uQkyH5p6fljWp/z0P3Dt6YRIbII6RgbbmdOoW1awkf788YaXXMGIKeWOzSpuAFRmJq29IsIKkku0KzyTcawqc+W+r8nkQWVG3mERnfZI8+nm3jYKHhDr5zFaDyofoZ3liWbfHoUVN9hPKEwmtjfenzzKf0jfn1DaFNkxA/8AXKGhYVAzJPF4IGbqplyGE/8igdAPGdMMtGVJwOY+tTCXCTNqdblBB2B/r8svfDJRzRewofSOaPb+evw18qfoBSDsKH+DADk/lTHWICFdxKtvJQppDR0V0U0OrWLsaxwidDp1JrMY0Fj7vUV2528gOX1Lc5Az2cyCWn688oaxzIqNNJzGRkOWR6tFp7AHm90j9eqiAntYy5gEPPB1rcn0z3n+woKkhAdvinkKJf7KWK7k0tJTpNccJY8nUHLharwvHQCOZyroJSQjdz0qdty2U9GpTpUGORYsHNE8AoZSbpea8sVBvcDdjZHuweZ09IPAQCEOaf7+pRZFPQGIuoZAMCVJ/5y1WEvmuRGxgYA4CABPg2gzloS6FVh/oDk+C91ggtgjj8tEDNKrwq7MGnBRMcnbgOFSkYPynK3rJTiS+OsB+/sgZjH0NMCyF1i16Kce7tF1ZLgQ6qgkO7D/4ljATh5k8sQIIN9PeKVns4zPIsUfnlkLUNJAm0e+BXT+JrGW5SVV8Hc5XtB/g6f6Vh+gPwW07QgoWFJC6DqDKG46tQwnpPQqcttDeIYwagHraIu8+TsLJaiQc6y3H6lqI27mSJCA3JwQONe7LyxfZK0RvTsXPtMKQSNMrUoGMtTKY8OTiYhxNRoN7BTTFeOnsGyCpyQPDzA5B1ilChhIdSYEF6KX52fHrB4BcP4x61RiX2B1y3JrQIQV7pTQu4l0gYl+p3l0CC1AjrHuHdCorPJs9KZzVcPPAtEFER+JMDXW4Ar5cvhYgV5/0i9CPFnYb18hiKFtQz516sea4gSodQzyl+n6EOLaXrnreDmBCzy5SrASHUIOqKplaqtEoyuWzG9sKL5BPUmAibDsE/dXnglweROwCNvHikGHRFXQfQ0Sp2MSIDgG+mV4x8GsL0n0i5VDmN4nfsx6LRJNYDRKt55SY3G2GLeFrDeEgG+l9AxW96/5YL5nFj2pdONs7ETxIIJIgGAqJkTylcsVhooiAl+/MlLCeMR6LSMRyKbPh4lFEVLO+B4NDY0hGENgBhKZtOXUEcOZiooICmpNdR2UGU1sxAPVKhRo8FEPTkQY+vVOiplsYCsVhKwx0mUhY+wFmmOQB5vlFDViqhnutR2DU+ojkqqaA7HqXcRxectRE4eLrLcQmXaFj5CPrkUJobWovITbFjNoxiqitxda8EFxVlsVAMUQxXFWgOghozyQzY2oQqJO6HyHqhtW6R+jQiUr9OaGkRD5HBNdX7tlgA=); }
+* { box-sizing: border-box; }
+body { margin: 0; background: #14101f; color: #f3effb; font-family: system-ui, sans-serif; }
+main { display: flex; gap: 40px; justify-content: center; padding: 24px; min-height: 100vh; align-items: center; }
+#paneel { width: 360px; }
+h1 { font-family: Lilita, sans-serif; font-weight: 400; font-size: 38px; line-height: 1; margin: 0 0 20px; }
+label { display: block; margin: 16px 0 6px; font-size: 14px; color: #c3b8d9; }
+input[type=text], select { width: 100%; padding: 11px; border-radius: 10px; border: 1px solid #43385f; background: #211a33; color: white; font-size: 16px; }
+input[type=range] { width: 100%; accent-color: #ff5c8d; }
+#kiesLied { display: block; margin: 0; padding: 20px; border: 2px dashed #6b5a96; border-radius: 14px; text-align: center; font-size: 16px; color: white; cursor: pointer; overflow-wrap: anywhere; }
+#kiesLied:hover { background: #211a33; }
+#kiesLied:focus-within { outline: 3px solid #39c6ff; }
+#bestand { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.rij { display: flex; gap: 10px; }
+.rij > div { flex: 1; }
+button { flex: 1; margin-top: 20px; padding: 14px; border: 0; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; color: #14101f; background: #39c6ff; }
+#opnemen { background: #ff5c8d; }
+button:disabled { opacity: 0.4; cursor: default; }
+button:focus-visible { outline: 3px solid white; }
+#status { min-height: 44px; font-size: 14px; line-height: 1.5; color: #c3b8d9; }
+.klein { flex: none; margin: 0; padding: 8px 14px; font-size: 14px; background: #33294f; color: white; }
+#dropLijst { margin-top: 10px; }
+#dropLijst[hidden] { display: none; }
+.drop { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; font-size: 15px; }
+.drop.uit span { text-decoration: line-through; opacity: 0.5; }
+canvas { height: calc(100vh - 48px); aspect-ratio: 9 / 16; border-radius: 18px; background: black; }
+@media (max-width: 800px) {
+  main { flex-direction: column; padding: 16px; gap: 20px; }
+  #paneel { width: 100%; }
+  canvas { width: 100%; height: auto; }
+}
+</style>
+</head>
+<body>
+<main>
+  <div id="paneel">
+    <h1>Voetjes Ritme Maker</h1>
+    <label id="kiesLied"><span id="liedNaam">Kies een liedje (mp3, wav, m4a)</span>
+      <input type="file" id="bestand" accept="audio/*,video/mp4"></label>
+
+    <label for="titel">Titel in de video</label>
+    <input type="text" id="titel" value="MIJN LIEDJE">
+
+    <label for="wereld">Wereld</label>
+    <select id="wereld">
+      <option value="bos">Toverbos</option>
+      <option value="stad">Neonstad</option>
+      <option value="strand">Strand</option>
+      <option value="winter">Winterdorp</option>
+      <option value="ruimte">Ruimte</option>
+      <option value="snoep">Snoepland</option>
+      <option value="zee">Onder water</option>
+    </select>
+
+    <label for="volg">Tegels volgen</label>
+    <select id="volg">
+      <option value="beat">De beat</option>
+      <option value="stem">De stem</option>
+    </select>
+
+    <div class="rij">
+      <div>
+        <label for="lengte">Lengte</label>
+        <select id="lengte">
+          <option value="15">15 sec</option>
+          <option value="30">30 sec</option>
+          <option value="45" selected>45 sec</option>
+          <option value="60">60 sec</option>
+          <option value="90">90 sec</option>
+        </select>
+      </div>
+      <div>
+        <label for="level">Level</label>
+        <select id="level">
+          <option value="alles">Makkelijk tot moeilijk</option>
+          <option value="0">Makkelijk</option>
+          <option value="1">Gemiddeld</option>
+          <option value="2">Moeilijk</option>
+        </select>
+      </div>
+    </div>
+
+    <label for="start">Begin van het stukje: <span id="startTekst">0:00</span></label>
+    <input type="range" id="start" min="0" max="0" step="0.5" value="0">
+
+    <label for="aantal">Minder of meer tegels</label>
+    <input type="range" id="aantal" min="0.4" max="1.6" step="0.1" value="1">
+
+    <div class="rij">
+      <button id="afspelen" disabled>Afspelen</button>
+      <button id="opnemen" disabled>Video opslaan</button>
+    </div>
+    <p id="status" role="status">Kies eerst een liedje.</p>
+    <button id="dropKnop" class="klein" aria-expanded="false" hidden>Drops bewerken</button>
+    <div id="dropLijst" hidden></div>
+  </div>
+  <canvas id="scherm" width="1080" height="1920"></canvas>
+</main>
+
+<!-- Hier haalt de pagina de AI-stemscheider op -->
+<script type="importmap">
+{ "imports": { "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.29.0/dist/ort.bundle.min.mjs" } }
+</script>
+<script>
+// ---------- BASIS ----------
+const canvas = document.getElementById("scherm");
+let c = canvas.getContext("2d");
+function el(id) { return document.getElementById(id); }
+
+const MIDDEN = 540;       // midden van het scherm
+const HORIZON = 640;      // hoogte van de horizon
+const DIEPTE = 610;       // hoe sterk het perspectief is
+const SNELHEID = 2.6;     // hoe snel de tegels komen
+const VER = 14;           // hoe ver je kan kijken
+const LEVELS = ["MAKKELIJK", "GEMIDDELD", "MOEILIJK"];
+const LEVELKLEUR = ["#7dff9b", "#ffd84d", "#ff6b6b"];
+
+// z = afstand. z = 1 is de plek waar je moet tikken.
+function schermY(z) { return HORIZON + DIEPTE / z; }
+function schermX(x, z) { return MIDDEN + x / z; }
+
+// Altijd hetzelfde "willekeurige" getal voor hetzelfde nummer
+function toeval(n) {
+  const g = Math.sin(n * 127.1 + 311.7) * 43758.5;
+  return g - Math.floor(g);
+}
+
+function vlak(x1, x2, z1, z2, kleur) {
+  c.fillStyle = kleur;
+  c.beginPath();
+  c.moveTo(schermX(x1, z1), schermY(z1));
+  c.lineTo(schermX(x2, z1), schermY(z1));
+  c.lineTo(schermX(x2, z2), schermY(z2));
+  c.lineTo(schermX(x1, z2), schermY(z2));
+  c.fill();
+}
+
+function cirkel(x, y, r, kleur) {
+  c.fillStyle = kleur;
+  c.beginPath();
+  c.arc(x, y, r, 0, Math.PI * 2);
+  c.fill();
+}
+
+function ovaal(x, y, rx, ry, kleur) {
+  c.fillStyle = kleur;
+  c.beginPath();
+  c.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
+  c.fill();
+}
+
+function veelhoek(punten, kleur) {
+  c.fillStyle = kleur;
+  c.beginPath();
+  for (const p of punten) c.lineTo(p[0], p[1]);
+  c.closePath();
+  c.fill();
+}
+
+function verloop(y1, y2, kleuren) {
+  const g = c.createLinearGradient(0, y1, 0, y2);
+  kleuren.forEach((k, i) => g.addColorStop(i / (kleuren.length - 1), k));
+  return g;
+}
+
+function gloed(x, y, r, kleur) {
+  const g = c.createRadialGradient(x, y, 0, x, y, r);
+  g.addColorStop(0, kleur);
+  g.addColorStop(1, kleur.replace(/[\d.]+\)$/, "0)"));   // zelfde kleur, maar doorzichtig
+  c.fillStyle = g;
+  c.fillRect(x - r, y - r, r * 2, r * 2);
+}
+
+function tekst(woord, x, y, grootte, kleur, maxBreedte) {
+  c.font = grootte + "px Lilita, 'Arial Black', sans-serif";
+  const breedte = c.measureText(woord).width;
+  if (maxBreedte && breedte > maxBreedte) {
+    grootte = grootte * maxBreedte / breedte;
+    c.font = grootte + "px Lilita, 'Arial Black', sans-serif";
+  }
+  c.textAlign = "center";
+  c.textBaseline = "middle";
+  c.lineJoin = "round";
+  c.lineWidth = grootte * 0.24;
+  c.strokeStyle = "#1a1030";
+  c.strokeText(woord, x, y + grootte * 0.07);
+  c.strokeText(woord, x, y);
+  c.fillStyle = kleur;
+  c.fillText(woord, x, y);
+}
+
+// Teken iets 1 keer op een los canvas, zodat het daarna snel gaat
+function plaatje(breedte, hoogte, tekenen) {
+  const p = document.createElement("canvas");
+  p.width = breedte;
+  p.height = hoogte;
+  const oud = c;
+  c = p.getContext("2d");
+  tekenen();
+  c = oud;
+  return p;
+}
+
+// ---------- ACHTERGRONDEN ----------
+function sterren(aantal, maxY) {
+  for (let i = 0; i < aantal; i++) {
+    c.globalAlpha = 0.3 + toeval(i + 900) * 0.7;
+    cirkel(toeval(i) * 1080, toeval(i + 300) * maxY, 1 + toeval(i + 600) * 3, "white");
+  }
+  c.globalAlpha = 1;
+}
+
+function wolk(x, y, s, kleur) {
+  c.fillStyle = kleur;
+  c.beginPath();
+  c.ellipse(x, y, 130 * s, 26 * s, 0, 0, 7);
+  c.ellipse(x - 45 * s, y - 24 * s, 48 * s, 40 * s, 0, 0, 7);
+  c.ellipse(x + 25 * s, y - 38 * s, 60 * s, 54 * s, 0, 0, 7);
+  c.fill();
+}
+
+function bergen(hoogte, stap, kleur, zaad) {
+  const punten = [[-50, HORIZON + 5]];
+  for (let x = -50; x <= 1130; x += stap) {
+    punten.push([x, HORIZON - hoogte * (0.35 + 0.65 * toeval(x + zaad))]);
+  }
+  punten.push([1130, HORIZON + 5]);
+  veelhoek(punten, kleur);
+}
+
+function luchtBos() {
+  c.fillStyle = verloop(0, HORIZON, ["#1a1250", "#4a2f9c", "#b45fc4", "#ffb3b8"]);
+  c.fillRect(0, 0, 1080, HORIZON + 5);
+  sterren(140, 460);
+  gloed(540, 500, 420, "rgba(255,240,200,0.55)");
+  cirkel(540, 500, 150, "#fff3cf");
+  cirkel(490, 460, 26, "#f6dfae");
+  cirkel(590, 520, 36, "#f6dfae");
+  cirkel(520, 565, 18, "#f6dfae");
+  wolk(170, 480, 1, "rgba(255,205,225,0.65)");
+  wolk(900, 430, 1.1, "rgba(255,205,225,0.55)");
+  wolk(740, 575, 0.8, "rgba(255,205,225,0.7)");
+  bergen(230, 130, "#7a4fb0", 5);
+  bergen(140, 85, "#4f3a94", 40);
+  for (let x = -20; x < 1110; x += 34) {
+    const h = 50 + toeval(x) * 75;
+    veelhoek([[x - 28, HORIZON + 5], [x, HORIZON - h], [x + 28, HORIZON + 5]], "#24406e");
+  }
+}
+
+function luchtStad() {
+  c.fillStyle = verloop(0, HORIZON, ["#0b0730", "#2b1069", "#8a1f8f", "#ff5fa2"]);
+  c.fillRect(0, 0, 1080, HORIZON + 5);
+  sterren(160, 430);
+  gloed(540, 520, 460, "rgba(255,120,170,0.6)");
+  c.save();
+  c.beginPath();
+  c.arc(540, 520, 185, 0, 7);
+  c.clip();
+  c.fillStyle = verloop(335, 705, ["#fff07a", "#ff9a5a", "#ff3f8e"]);
+  c.fillRect(340, 330, 400, 380);
+  c.restore();
+  const lagen = [["#5b2391", 210, 74], ["#2c1259", 150, 58]];
+  lagen.forEach((laag, l) => {
+    for (let i = 0; i < 22; i++) {
+      const x = i * laag[2] - 40;
+      const afstand = Math.min(1, Math.abs(x + 30 - 540) / 420);
+      const h = 45 + laag[1] * (0.3 + 0.9 * toeval(i + l * 50)) * (0.35 + 0.65 * afstand);
+      c.fillStyle = laag[0];
+      c.fillRect(x, HORIZON - h, laag[2] - 8, h + 5);
+      for (let y = HORIZON - h + 12; y < HORIZON - 12; y += 18) {
+        for (let r = 0; r < 4; r++) {
+          if (toeval(i * 91 + y * 7 + r * 13) < 0.45) continue;
+          c.fillStyle = toeval(y + r + i) < 0.5 ? "#ffd27a" : "#5fe3ff";
+          c.globalAlpha = 0.75;
+          c.fillRect(x + 8 + r * 13, y, 6, 8);
+          c.globalAlpha = 1;
+        }
+      }
+    }
+  });
+}
+
+function luchtStrand() {
+  c.fillStyle = verloop(0, HORIZON, ["#2a7fd6", "#5cc3ee", "#ffd9a8", "#ff9f7c"]);
+  c.fillRect(0, 0, 1080, HORIZON + 5);
+  gloed(540, 520, 480, "rgba(255,245,190,0.85)");
+  cirkel(540, 510, 125, "#fff4b8");
+  wolk(190, 440, 1.1, "rgba(255,255,255,0.85)");
+  wolk(890, 390, 1.3, "rgba(255,255,255,0.8)");
+  wolk(800, 520, 0.7, "rgba(255,255,255,0.7)");
+  // zee
+  c.fillStyle = verloop(555, HORIZON, ["#ffc79a", "#28b3c9", "#1590b5"]);
+  c.fillRect(0, 565, 1080, HORIZON - 560);
+  for (let i = 0; i < 60; i++) {
+    const y = 572 + toeval(i) * 62;
+    const x = 540 + (toeval(i + 80) - 0.5) * (i < 35 ? 280 : 1080);
+    c.fillStyle = "rgba(255,250,215,0.75)";
+    c.fillRect(x, y, 20 + toeval(i + 20) * 55, 3);
+  }
+  // eilandjes
+  ovaal(120, 580, 170, 48, "#3f9a7d");
+  ovaal(985, 582, 150, 62, "#2f8573");
+  c.fillStyle = "#1f9dbb";
+  c.fillRect(0, 581, 300, 25);
+  c.fillRect(810, 583, 270, 25);
+}
+
+function luchtWinter() {
+  c.fillStyle = verloop(0, HORIZON, ["#0c1b4d", "#1f3f8f", "#5b8fd6", "#cfe6ff"]);
+  c.fillRect(0, 0, 1080, HORIZON + 5);
+  sterren(150, 430);
+  // noorderlicht
+  for (let b = 0; b < 3; b++) {
+    for (let x = 0; x < 1080; x += 6) {
+      const y = 215 + b * 75 + Math.sin(x / 130 + b * 2) * 45 + Math.sin(x / 47 + b) * 12;
+      const h = 130 + Math.sin(x / 60 + b * 3) * 50;
+      const g = c.createLinearGradient(0, y - h, 0, y);
+      g.addColorStop(0, "rgba(90,255,200,0)");
+      g.addColorStop(1, ["rgba(90,255,190,0.4)", "rgba(120,220,255,0.32)", "rgba(200,140,255,0.3)"][b]);
+      c.fillStyle = g;
+      c.fillRect(x, y - h, 6, h);
+    }
+  }
+  // bergen met sneeuw
+  const toppen = [[150, 200, 260], [420, 130, 210], [700, 170, 240], [960, 230, 280]];
+  for (const b of toppen) {
+    const top = HORIZON - b[1];
+    veelhoek([[b[0] - b[2], HORIZON + 5], [b[0], top], [b[0] + b[2], HORIZON + 5]], "#5674b8");
+    veelhoek([[b[0], top], [b[0] + b[2], HORIZON + 5], [b[0] + 20, HORIZON + 5]], "#425d9f");
+    veelhoek([[b[0] - b[2] * 0.4, top + b[1] * 0.4], [b[0], top], [b[0] + b[2] * 0.4, top + b[1] * 0.4],
+      [b[0] + b[2] * 0.2, top + b[1] * 0.33], [b[0], top + b[1] * 0.52], [b[0] - b[2] * 0.18, top + b[1] * 0.32]], "#f4faff");
+  }
+  for (let x = -20; x < 1110; x += 30) {
+    const h = 28 + toeval(x) * 50;
+    veelhoek([[x - 24, HORIZON + 5], [x, HORIZON - h], [x + 24, HORIZON + 5]], "#a9c8ec");
+  }
+}
+
+function planeet(x, y, r, licht, donker) {
+  c.save();
+  c.beginPath();
+  c.arc(x, y, r, 0, 7);
+  c.clip();
+  c.fillStyle = licht;
+  c.fillRect(x - r, y - r, r * 2, r * 2);
+  for (let i = 0; i < 5; i++) {
+    ovaal(x, y - r * 0.75 + i * r * 0.4, r * 1.1, r * 0.09, "rgba(255,255,255,0.18)");
+  }
+  c.strokeStyle = donker;
+  c.lineWidth = r * 0.7;
+  c.beginPath();
+  c.arc(x - r * 0.45, y - r * 0.35, r * 1.45, 0, 7);
+  c.stroke();
+  c.restore();
+}
+
+function luchtRuimte() {
+  c.fillStyle = verloop(0, HORIZON, ["#05051c", "#130b3d", "#3a1766", "#7d2f8c"]);
+  c.fillRect(0, 0, 1080, HORIZON + 5);
+  gloed(220, 330, 380, "rgba(60,190,255,0.28)");
+  gloed(850, 240, 420, "rgba(255,80,190,0.3)");
+  gloed(560, 560, 380, "rgba(255,160,90,0.28)");
+  sterren(320, 620);
+  // grote planeet met ring
+  const ring = kant => {
+    c.strokeStyle = "#ffd9a0";
+    c.lineWidth = 22;
+    c.beginPath();
+    c.ellipse(540, 480, 270, 58, -0.22, kant * Math.PI, (kant + 1) * Math.PI);
+    c.stroke();
+    c.strokeStyle = "#c98bff";
+    c.lineWidth = 9;
+    c.beginPath();
+    c.ellipse(540, 480, 305, 70, -0.22, kant * Math.PI, (kant + 1) * Math.PI);
+    c.stroke();
+  };
+  ring(1);
+  planeet(540, 480, 150, "#ff9b6b", "#b8447f");
+  ring(0);
+  planeet(135, 470, 58, "#6fe3e0", "#2a7fae");
+  planeet(955, 510, 38, "#c7a4ff", "#6d4bc0");
+  bergen(60, 70, "#432069", 12);
+}
+
+function luchtSnoep() {
+  c.fillStyle = verloop(0, HORIZON, ["#6ec6ff", "#a9dcff", "#ffd3ec", "#fff0c9"]);
+  c.fillRect(0, 0, 1080, HORIZON + 5);
+  const boog = ["#ff7b93", "#ffb36b", "#ffe77a", "#8fe6a2", "#7cc8ff", "#c39bff"];
+  boog.forEach((k, i) => {
+    c.strokeStyle = k;
+    c.lineWidth = 23;
+    c.beginPath();
+    c.arc(540, HORIZON + 40, 430 - i * 22, Math.PI, 0);
+    c.stroke();
+  });
+  wolk(140, 520, 1.5, "#ffc4e1");
+  wolk(945, 520, 1.5, "#ffc4e1");
+  wolk(230, 330, 0.8, "#ffffff");
+  wolk(870, 290, 1, "#ffffff");
+  // ijsbergen met saus
+  const bollen = [[60, 150, "#ffb3d1"], [230, 105, "#fff0d6"], [390, 80, "#b9efd2"], [690, 80, "#ffe08a"], [850, 110, "#ffb3d1"], [1020, 155, "#cdb5ff"]];
+  for (const b of bollen) {
+    cirkel(b[0], HORIZON + 30, b[1], b[2]);
+    c.save();
+    c.beginPath();
+    c.arc(b[0], HORIZON + 30, b[1], 0, 7);
+    c.clip();
+    c.fillStyle = "#fffaf2";
+    c.beginPath();
+    c.moveTo(b[0] - b[1], HORIZON - b[1]);
+    for (let i = 0; i <= 6; i++) {
+      c.quadraticCurveTo(b[0] - b[1] + (i - 0.5) * b[1] / 3, HORIZON - b[1] * (i % 2 ? 0.05 : 0.3), b[0] - b[1] + i * b[1] / 3, HORIZON - b[1] * 0.35);
+    }
+    c.lineTo(b[0] + b[1], HORIZON - b[1]);
+    c.fill();
+    c.restore();
+  }
+}
+
+function luchtZee() {
+  c.fillStyle = verloop(0, HORIZON, ["#7ff0ee", "#28b4d8", "#1474b8", "#0f4f94"]);
+  c.fillRect(0, 0, 1080, HORIZON + 5);
+  gloed(540, 0, 620, "rgba(255,255,230,0.7)");
+  for (let i = 0; i < 9; i++) {
+    const x = 540 + (i - 4) * 70;
+    const v = 540 + (i - 4) * 260;
+    c.globalAlpha = 0.08 + toeval(i) * 0.1;
+    veelhoek([[x - 18, 0], [x + 18, 0], [v + 70, HORIZON], [v - 70, HORIZON]], "white");
+  }
+  c.globalAlpha = 1;
+  // rotsen
+  c.fillStyle = "#11579b";
+  for (const b of [[70, 200], [250, 110], [860, 130], [1030, 230]]) {
+    c.beginPath();
+    c.ellipse(b[0], HORIZON + 10, 130, b[1], 0, 0, 7);
+    c.fill();
+  }
+  // school vissen
+  for (let i = 0; i < 22; i++) {
+    const x = 250 + toeval(i) * 560;
+    const y = 430 + toeval(i + 50) * 130;
+    ovaal(x, y, 15, 7, "#0d4688");
+    veelhoek([[x - 12, y], [x - 26, y - 8], [x - 26, y + 8]], "#0d4688");
+  }
+}
+
+// ---------- DINGEN LANGS DE WEG ----------
+// Elk plaatje staat met zijn onderkant op de grond.
+function spar(k1, k2, k3) {
+  return plaatje(560, 900, () => {
+    c.fillStyle = "#5a3353";
+    c.fillRect(245, 740, 70, 155);
+    c.fillStyle = "#44264a";
+    c.fillRect(285, 740, 30, 155);
+    const lagen = [[790, 260, 340], [590, 215, 300], [390, 165, 300]];
+    lagen.forEach((l, i) => {
+      const top = l[0] - l[2];
+      veelhoek([[280 - l[1], l[0]], [280, top], [280 + l[1], l[0]], [280, l[0] + 38]], [k1, k2, k3][i]);
+      veelhoek([[280, top], [280 + l[1], l[0]], [280, l[0] + 38]], "rgba(15,10,60,0.28)");
+      veelhoek([[280, top], [280 - l[1], l[0]], [280 - l[1] * 0.68, l[0] + 12]], "rgba(255,255,255,0.13)");
+    });
+  });
+}
+
+function paddenstoel(kleur, licht) {
+  return plaatje(460, 460, () => {
+    gloed(230, 210, 225, licht);
+    c.fillStyle = "#ffeedd";
+    c.beginPath();
+    c.moveTo(185, 220);
+    c.quadraticCurveTo(195, 360, 160, 450);
+    c.lineTo(300, 450);
+    c.quadraticCurveTo(265, 360, 275, 220);
+    c.fill();
+    c.fillStyle = "rgba(90,40,120,0.25)";
+    c.beginPath();
+    c.ellipse(230, 258, 58, 34, 0, 0, 7);
+    c.fill();
+    c.fillStyle = kleur;
+    c.beginPath();
+    c.moveTo(50, 240);
+    c.bezierCurveTo(60, 20, 400, 20, 410, 240);
+    c.quadraticCurveTo(230, 290, 50, 240);
+    c.fill();
+    ovaal(230, 135, 42, 32, "rgba(255,255,255,0.9)");
+    ovaal(125, 195, 27, 28, "rgba(255,255,255,0.9)");
+    ovaal(335, 195, 27, 28, "rgba(255,255,255,0.9)");
+    ovaal(150, 115, 40, 13, "rgba(255,255,255,0.28)");
+  });
+}
+
+function lantaarn(licht, paal) {
+  return plaatje(400, 760, () => {
+    gloed(200, 200, 200, licht);
+    c.fillStyle = paal;
+    c.fillRect(187, 270, 26, 490);
+    c.fillRect(160, 730, 80, 30);
+    veelhoek([[125, 135], [200, 60], [275, 135]], paal);
+    c.fillStyle = "#fff6c8";
+    c.fillRect(148, 135, 104, 125);
+    c.fillStyle = paal;
+    c.fillRect(140, 255, 120, 20);
+    c.fillRect(194, 135, 12, 125);
+  });
+}
+
+function bloemen() {
+  return plaatje(300, 200, () => {
+    const kleuren = ["#ffd84d", "#ff8ad0", "#ffffff", "#8fe9ff"];
+    for (let i = 0; i < 7; i++) {
+      const x = 35 + i * 38;
+      const y = 60 + toeval(i + 7) * 60;
+      c.strokeStyle = "#2f8f74";
+      c.lineWidth = 8;
+      c.beginPath();
+      c.moveTo(x, 200);
+      c.lineTo(x, y);
+      c.stroke();
+      for (let b = 0; b < 5; b++) {
+        cirkel(x + Math.cos(b * 1.257) * 14, y + Math.sin(b * 1.257) * 14, 12, kleuren[i % 4]);
+      }
+      cirkel(x, y, 9, "#ff9d3c");
+    }
+  });
+}
+
+function gebouw(zaad, muur, zijkant, neon) {
+  return plaatje(620, 1300, () => {
+    c.fillStyle = verloop(100, 1300, [muur, "#150a33"]);
+    c.fillRect(40, 110, 400, 1190);
+    veelhoek([[440, 110], [580, 170], [580, 1300], [440, 1300]], zijkant);
+    c.fillStyle = zijkant;
+    c.fillRect(120, 50, 150, 60);
+    c.fillRect(330, 0, 12, 110);
+    for (let y = 170; y < 1220; y += 66) {
+      for (let x = 0; x < 5; x++) {
+        const aan = toeval(zaad + y + x * 17) > 0.4;
+        c.fillStyle = aan ? (toeval(zaad + x + y * 3) > 0.45 ? "#ffd98a" : "#74e6ff") : "#241350";
+        c.fillRect(72 + x * 72, y, 46, 38);
+      }
+    }
+    c.strokeStyle = neon;
+    c.lineWidth = 12;
+    c.strokeRect(40, 110, 400, 1190);
+    // uithangbord
+    c.fillStyle = "#12082b";
+    c.fillRect(465, 330, 115, 370);
+    c.strokeStyle = neon;
+    c.strokeRect(465, 330, 115, 370);
+    for (let i = 0; i < 3; i++) {
+      c.lineWidth = 10;
+      c.beginPath();
+      if ((i + zaad) % 2 === 0) c.arc(522, 392 + i * 122, 30, 0, 7);
+      else c.rect(494, 364 + i * 122, 56, 56);
+      c.stroke();
+    }
+  });
+}
+
+function neonPalm(blad, stam, noten) {
+  return plaatje(760, 960, () => {
+    c.strokeStyle = stam;
+    c.lineCap = "round";
+    for (let i = 0; i < 14; i++) {
+      const p = i / 14;
+      c.lineWidth = 58 - p * 24;
+      c.beginPath();
+      c.moveTo(350 + Math.sin(p * 1.6) * 60, 940 - p * 640);
+      c.lineTo(350 + Math.sin((p + 0.055) * 1.6) * 60, 940 - (p + 0.055) * 640);
+      c.stroke();
+    }
+    c.lineWidth = 6;
+    c.strokeStyle = "rgba(40,10,40,0.25)";
+    for (let y = 380; y < 930; y += 46) {
+      const p = (940 - y) / 640;
+      const x = 350 + Math.sin(p * 1.6) * 60;
+      c.beginPath();
+      c.moveTo(x - 20, y);
+      c.lineTo(x + 20, y + 8);
+      c.stroke();
+    }
+    const bladeren = [[-330, 60], [-290, -130], [-120, -230], [110, -235], [285, -130], [325, 60], [-190, 190], [190, 190]];
+    bladeren.forEach((b, i) => {
+      const x = 405, y = 285;
+      c.fillStyle = blad[i % blad.length];
+      c.beginPath();
+      c.moveTo(x, y);
+      c.quadraticCurveTo(x + b[0] * 0.55, y + b[1] - 95, x + b[0], y + b[1] + 45);
+      c.quadraticCurveTo(x + b[0] * 0.5, y + b[1] * 0.75 + 20, x, y);
+      c.fill();
+    });
+    cirkel(380, 315, 26, noten);
+    cirkel(428, 320, 26, noten);
+  });
+}
+
+function parasol(k1, k2) {
+  return plaatje(560, 620, () => {
+    ovaal(290, 598, 190, 20, "rgba(120,60,30,0.25)");
+    c.fillStyle = "#fff8ea";
+    c.fillRect(271, 130, 18, 470);
+    for (let i = 0; i < 6; i++) {
+      c.fillStyle = i % 2 === 0 ? k1 : k2;
+      c.beginPath();
+      c.moveTo(280, 60);
+      c.quadraticCurveTo(280 + (i - 3) * 75, 90, 30 + i * 83.4, 290);
+      c.quadraticCurveTo(72 + i * 83.4, 262, 113 + i * 83.4, 290);
+      c.quadraticCurveTo(280 + (i - 2) * 75, 90, 280, 60);
+      c.fill();
+    }
+    cirkel(280, 58, 14, "#fff8ea");
+    // handdoek
+    veelhoek([[330, 560], [520, 560], [555, 605], [345, 605]], k1);
+    veelhoek([[390, 560], [425, 560], [447, 605], [408, 605]], k2);
+  });
+}
+
+function surfplank(k1, k2) {
+  return plaatje(220, 560, () => {
+    ovaal(110, 545, 90, 14, "rgba(120,60,30,0.25)");
+    ovaal(110, 280, 80, 270, k1);
+    c.save();
+    c.beginPath();
+    c.ellipse(110, 280, 80, 270, 0, 0, 7);
+    c.clip();
+    c.fillStyle = k2;
+    c.fillRect(20, 190, 180, 60);
+    c.fillRect(20, 275, 180, 24);
+    c.fillStyle = "rgba(255,255,255,0.5)";
+    c.fillRect(105, 0, 9, 560);
+    c.restore();
+  });
+}
+
+function strandbal() {
+  return plaatje(240, 240, () => {
+    ovaal(120, 226, 95, 13, "rgba(120,60,30,0.25)");
+    const kleuren = ["#ff5470", "#fff8ea", "#2fb7e0", "#fff8ea", "#ffc93c", "#fff8ea"];
+    for (let i = 0; i < 6; i++) {
+      c.fillStyle = kleuren[i];
+      c.beginPath();
+      c.moveTo(105, 100);
+      c.arc(120, 120, 105, i * 1.0472, (i + 1) * 1.0472);
+      c.fill();
+    }
+    cirkel(105, 100, 17, "#fff8ea");
+  });
+}
+
+// winter
+function sneeuwSpar(k1, k2) {
+  return plaatje(560, 900, () => {
+    ovaal(280, 880, 150, 20, "rgba(40,80,150,0.25)");
+    c.fillStyle = "#6b4a5e";
+    c.fillRect(248, 740, 64, 145);
+    const lagen = [[790, 250, 330], [590, 205, 290], [395, 155, 290]];
+    for (const l of lagen) {
+      const top = l[0] - l[2];
+      veelhoek([[280 - l[1], l[0]], [280, top], [280 + l[1], l[0]], [280, l[0] + 34]], k1);
+      veelhoek([[280, top], [280 + l[1], l[0]], [280, l[0] + 34]], k2);
+      // sneeuw
+      const b = l[1] * 0.62;
+      const y = top + l[2] * 0.62;
+      veelhoek([[280, top - 6], [280 + b, y], [280 + b * 0.55, y - 22], [280 + b * 0.25, y + 26], [280, y - 14],
+        [280 - b * 0.3, y + 30], [280 - b * 0.6, y - 18], [280 - b, y]], "#f6fbff");
+    }
+  });
+}
+
+function sneeuwpop() {
+  return plaatje(420, 620, () => {
+    ovaal(210, 598, 160, 20, "rgba(40,80,150,0.25)");
+    c.strokeStyle = "#6b4a3a";
+    c.lineWidth = 12;
+    c.lineCap = "round";
+    c.beginPath();
+    c.moveTo(110, 330); c.lineTo(20, 250);
+    c.moveTo(310, 330); c.lineTo(400, 250);
+    c.stroke();
+    cirkel(210, 475, 130, "#dcebfa");
+    cirkel(200, 465, 122, "white");
+    cirkel(210, 300, 98, "#dcebfa");
+    cirkel(203, 293, 92, "white");
+    cirkel(210, 172, 72, "#dcebfa");
+    cirkel(205, 167, 68, "white");
+    cirkel(185, 155, 9, "#1d2440");
+    cirkel(233, 155, 9, "#1d2440");
+    veelhoek([[205, 168], [205, 190], [275, 186]], "#ff8b3d");
+    for (const y of [285, 325, 430]) cirkel(210, y, 10, "#1d2440");
+    c.fillStyle = "#e8415f";
+    c.fillRect(140, 218, 140, 32);
+    c.fillRect(245, 230, 34, 100);
+    c.fillStyle = "#28335e";
+    c.fillRect(125, 98, 170, 20);
+    c.fillRect(155, 10, 110, 92);
+    c.fillStyle = "#e8415f";
+    c.fillRect(155, 74, 110, 22);
+  });
+}
+
+function huisje(muur, donker) {
+  return plaatje(760, 760, () => {
+    gloed(330, 560, 330, "rgba(255,205,110,0.4)");
+    c.fillStyle = muur;
+    c.fillRect(130, 370, 400, 380);
+    veelhoek([[530, 370], [660, 400], [660, 750], [530, 750]], donker);
+    c.fillStyle = donker;
+    c.fillRect(440, 110, 70, 150);
+    veelhoek([[80, 385], [330, 110], [580, 385]], "#8b4a5e");
+    veelhoek([[330, 110], [500, 150], [710, 410], [580, 385]], "#6d3650");
+    // sneeuw op het dak
+    veelhoek([[60, 390], [330, 85], [500, 130], [720, 412], [690, 425], [600, 398], [580, 410], [330, 150], [100, 400]], "white");
+    c.fillStyle = "white";
+    c.fillRect(430, 95, 90, 28);
+    c.fillStyle = "#ffe08a";
+    c.fillRect(175, 450, 100, 100);
+    c.fillRect(385, 450, 100, 100);
+    veelhoek([[570, 470], [625, 482], [625, 570], [570, 562]], "#ffe08a");
+    c.fillStyle = "#6d3650";
+    c.fillRect(290, 560, 82, 190);
+    c.fillStyle = muur;
+    c.fillRect(220, 450, 10, 100);
+    c.fillRect(175, 495, 100, 10);
+    c.fillRect(430, 450, 10, 100);
+    c.fillRect(385, 495, 100, 10);
+    cirkel(330, 270, 36, "#ffe08a");
+    ovaal(350, 750, 340, 26, "white");
+  });
+}
+
+function cadeaus() {
+  return plaatje(420, 300, () => {
+    const d = [[20, 120, 180, 170, "#e8415f", "#ffe08a"], [215, 160, 180, 130, "#3f7fe0", "#ffffff"], [120, 30, 130, 100, "#3cb878", "#ffb3d1"]];
+    for (const p of d) {
+      c.fillStyle = p[4];
+      c.fillRect(p[0], p[1], p[2], p[3]);
+      c.fillStyle = "rgba(255,255,255,0.18)";
+      c.fillRect(p[0], p[1], p[2], 26);
+      c.fillStyle = p[5];
+      c.fillRect(p[0] + p[2] / 2 - 11, p[1], 22, p[3]);
+      ovaal(p[0] + p[2] / 2 - 22, p[1] - 8, 24, 13, p[5]);
+      ovaal(p[0] + p[2] / 2 + 22, p[1] - 8, 24, 13, p[5]);
+    }
+  });
+}
+
+// ruimte
+function kristal(licht, midden, donker, glans) {
+  return plaatje(560, 760, () => {
+    gloed(280, 480, 270, glans);
+    const d = [[150, 330, 70, -60], [410, 380, 65, 60], [280, 60, 100, 0]];
+    for (const k of d) {
+      const x = k[0], top = k[1], b = k[2], s = k[3];
+      veelhoek([[x + s, top], [x + s - b * 0.8, top + 130], [x - b * 0.6, 750], [x, 750], [x + s * 0.8, top + 160]], licht);
+      veelhoek([[x + s, top], [x + s * 0.8, top + 160], [x, 750], [x + b * 0.6, 750], [x + s + b * 0.8, top + 130]], donker);
+      veelhoek([[x + s, top], [x + s - b * 0.8, top + 130], [x + s * 0.8, top + 160], [x + s + b * 0.8, top + 130]], midden);
+    }
+  });
+}
+
+function raket() {
+  return plaatje(460, 1000, () => {
+    ovaal(230, 980, 170, 18, "rgba(0,0,0,0.35)");
+    veelhoek([[120, 640], [20, 860], [20, 960], [130, 860]], "#d63a6a");
+    veelhoek([[340, 640], [440, 860], [440, 960], [330, 860]], "#b02a5a");
+    c.fillStyle = "#6a6f95";
+    c.fillRect(165, 860, 130, 60);
+    c.fillStyle = "#f2f4ff";
+    c.beginPath();
+    c.moveTo(230, 30);
+    c.bezierCurveTo(400, 250, 380, 650, 330, 870);
+    c.lineTo(130, 870);
+    c.bezierCurveTo(80, 650, 60, 250, 230, 30);
+    c.fill();
+    c.save();
+    c.clip();
+    c.fillStyle = "#ff5a86";
+    c.fillRect(50, 0, 360, 235);
+    c.fillRect(50, 760, 360, 40);
+    c.fillStyle = "rgba(60,50,130,0.2)";
+    c.fillRect(270, 0, 200, 900);
+    c.restore();
+    cirkel(230, 400, 76, "#4a5085");
+    cirkel(230, 400, 58, "#6fe6ff");
+    ovaal(210, 378, 22, 14, "rgba(255,255,255,0.8)");
+    veelhoek([[212, 640], [248, 640], [252, 960], [208, 960]], "#ff5a86");
+  });
+}
+
+function ufo() {
+  return plaatje(620, 900, () => {
+    const g = c.createLinearGradient(0, 230, 0, 890);
+    g.addColorStop(0, "rgba(140,255,190,0.65)");
+    g.addColorStop(1, "rgba(140,255,190,0)");
+    veelhoek([[220, 230], [400, 230], [560, 890], [60, 890]], g);
+    ovaal(310, 130, 115, 105, "#a8f4ff");
+    ovaal(310, 140, 48, 58, "#6fdc8a");
+    cirkel(292, 128, 13, "#101632");
+    cirkel(328, 128, 13, "#101632");
+    ovaal(310, 210, 280, 68, "#8f97d6");
+    ovaal(310, 192, 280, 58, "#c3c9f5");
+    ovaal(310, 176, 150, 26, "#8f97d6");
+    for (let i = 0; i < 5; i++) cirkel(110 + i * 100, 214 + (2 - Math.abs(i - 2)) * 12, 15, i % 2 ? "#ff6fae" : "#ffe08a");
+  });
+}
+
+function maansteen() {
+  return plaatje(420, 260, () => {
+    veelhoek([[20, 250], [60, 130], [160, 40], [270, 60], [370, 150], [400, 250]], "#8a63c4");
+    veelhoek([[270, 60], [370, 150], [400, 250], [240, 250], [220, 140]], "#64419c");
+    veelhoek([[60, 130], [160, 40], [270, 60], [220, 140]], "#ab86de");
+    ovaal(130, 180, 28, 17, "#64419c");
+  });
+}
+
+// snoep
+function lolly(k1, k2) {
+  return plaatje(480, 1000, () => {
+    c.fillStyle = "#fffaf2";
+    c.fillRect(224, 380, 32, 610);
+    c.fillStyle = "rgba(200,90,140,0.25)";
+    c.fillRect(242, 380, 14, 610);
+    cirkel(240, 230, 218, k1);
+    c.save();
+    c.beginPath();
+    c.arc(240, 230, 218, 0, 7);
+    c.clip();
+    for (let a = 0; a < 6; a++) {
+      c.fillStyle = k2;
+      c.beginPath();
+      c.moveTo(240, 230);
+      for (let i = 0; i <= 20; i++) c.lineTo(240 + Math.cos(a * 1.047 + i * 0.09) * i * 12, 230 + Math.sin(a * 1.047 + i * 0.09) * i * 12);
+      for (let i = 20; i >= 0; i--) c.lineTo(240 + Math.cos(a * 1.047 + 0.52 + i * 0.09) * i * 12, 230 + Math.sin(a * 1.047 + 0.52 + i * 0.09) * i * 12);
+      c.fill();
+    }
+    c.restore();
+    ovaal(160, 110, 62, 26, "rgba(255,255,255,0.5)");
+    veelhoek([[240, 480], [140, 430], [140, 540]], k2);
+    veelhoek([[240, 480], [340, 430], [340, 540]], k2);
+    cirkel(240, 482, 24, k1);
+  });
+}
+
+function zuurstok(kleur) {
+  return plaatje(420, 860, () => {
+    function vorm() {
+      c.beginPath();
+      c.moveTo(130, 840);
+      c.lineTo(130, 200);
+      c.arc(225, 200, 95, Math.PI, 0);
+      c.lineTo(320, 270);
+    }
+    c.lineCap = "round";
+    c.strokeStyle = "#fffaf2";
+    c.lineWidth = 78;
+    vorm();
+    c.stroke();
+    c.strokeStyle = kleur;
+    c.lineCap = "butt";
+    c.setLineDash([46, 46]);
+    c.lineWidth = 78;
+    vorm();
+    c.stroke();
+    c.setLineDash([]);
+    c.strokeStyle = "rgba(255,255,255,0.5)";
+    c.lineWidth = 12;
+    c.translate(-18, 0);
+    vorm();
+    c.stroke();
+  });
+}
+
+function cupcake(room, bakje) {
+  return plaatje(520, 600, () => {
+    ovaal(260, 582, 160, 16, "rgba(150,60,110,0.25)");
+    veelhoek([[90, 320], [430, 320], [375, 585], [145, 585]], bakje);
+    c.fillStyle = "rgba(255,255,255,0.35)";
+    for (let i = 0; i < 5; i++) veelhoek([[120 + i * 66, 320], [145 + i * 66, 320], [168 + i * 48, 585], [152 + i * 48, 585]], "rgba(255,255,255,0.35)");
+    ovaal(260, 310, 215, 85, room);
+    ovaal(260, 225, 165, 75, room);
+    ovaal(260, 150, 110, 62, room);
+    ovaal(225, 275, 130, 22, "rgba(255,255,255,0.4)");
+    ovaal(235, 195, 95, 17, "rgba(255,255,255,0.4)");
+    const k = ["#ff5a86", "#ffd84d", "#5cc3ee", "#8fe6a2"];
+    for (let i = 0; i < 16; i++) cirkel(100 + toeval(i) * 320, 230 + toeval(i + 30) * 110, 9, k[i % 4]);
+    cirkel(260, 75, 42, "#e8294f");
+    ovaal(246, 60, 13, 9, "rgba(255,255,255,0.8)");
+  });
+}
+
+function gomsnoep() {
+  return plaatje(440, 260, () => {
+    const d = [[95, "#ff6f91"], [225, "#ffc93c"], [350, "#7bd88f"]];
+    for (const g of d) {
+      c.fillStyle = g[1];
+      c.beginPath();
+      c.moveTo(g[0] - 75, 250);
+      c.bezierCurveTo(g[0] - 75, 40, g[0] + 75, 40, g[0] + 75, 250);
+      c.fill();
+      for (let i = 0; i < 14; i++) cirkel(g[0] - 45 + toeval(i + g[0]) * 90, 130 + toeval(i + 9 + g[0]) * 105, 4, "rgba(255,255,255,0.8)");
+    }
+  });
+}
+
+// onder water
+function koraal(kleur, licht) {
+  return plaatje(640, 760, () => {
+    c.lineCap = "round";
+    function tak(x, y, hoek, lang, dik) {
+      const x2 = x + Math.cos(hoek) * lang;
+      const y2 = y + Math.sin(hoek) * lang;
+      c.strokeStyle = kleur;
+      c.lineWidth = dik;
+      c.beginPath();
+      c.moveTo(x, y);
+      c.lineTo(x2, y2);
+      c.stroke();
+      if (dik < 26) {
+        cirkel(x2, y2, dik * 0.62, licht);
+        return;
+      }
+      tak(x2, y2, hoek - 0.5, lang * 0.76, dik * 0.7);
+      tak(x2, y2, hoek + 0.42, lang * 0.8, dik * 0.7);
+    }
+    tak(320, 750, -Math.PI / 2, 165, 84);
+    tak(320, 740, -Math.PI / 2 - 0.75, 120, 60);
+    tak(320, 740, -Math.PI / 2 + 0.75, 120, 60);
+  });
+}
+
+function zeewier(k1, k2) {
+  return plaatje(420, 1000, () => {
+    for (let i = 0; i < 5; i++) {
+      const top = 40 + toeval(i + 3) * 330;
+      const x = 80 + i * 66;
+      c.fillStyle = i % 2 ? k1 : k2;
+      c.beginPath();
+      c.moveTo(x - 24, 1000);
+      for (let y = 1000; y >= top; y -= 20) c.lineTo(x - 26 * (y - top) / (1000 - top) + Math.sin(y / 85 + i) * 32, y);
+      for (let y = top; y <= 1000; y += 20) c.lineTo(x + 26 * (y - top) / (1000 - top) + Math.sin(y / 85 + i) * 32 + 6, y);
+      c.fill();
+    }
+  });
+}
+
+function kwal(kleur) {
+  return plaatje(420, 900, () => {
+    gloed(210, 180, 205, "rgba(255,190,255,0.5)");
+    c.strokeStyle = kleur;
+    c.lineCap = "round";
+    for (let i = 0; i < 6; i++) {
+      c.globalAlpha = 0.8;
+      c.lineWidth = 14;
+      c.beginPath();
+      c.moveTo(105 + i * 42, 220);
+      for (let y = 220; y < 440 + (i % 3) * 55; y += 10) c.lineTo(105 + i * 42 + Math.sin(y / 32 + i) * 16, y);
+      c.stroke();
+    }
+    c.globalAlpha = 1;
+    c.fillStyle = kleur;
+    c.beginPath();
+    c.moveTo(60, 230);
+    c.bezierCurveTo(60, 0, 360, 0, 360, 230);
+    for (let i = 0; i < 5; i++) c.quadraticCurveTo(330 - i * 60, 270, 300 - i * 60, 230);
+    c.fill();
+    ovaal(150, 115, 40, 22, "rgba(255,255,255,0.55)");
+    cirkel(175, 185, 10, "#2a1550");
+    cirkel(245, 185, 10, "#2a1550");
+    c.strokeStyle = "#2a1550";
+    c.lineWidth = 6;
+    c.beginPath();
+    c.arc(210, 190, 16, 0.3, 2.84);
+    c.stroke();
+  });
+}
+
+function schatkist() {
+  return plaatje(520, 440, () => {
+    gloed(260, 190, 215, "rgba(255,225,110,0.75)");
+    veelhoek([[60, 170], [100, 40], [420, 40], [460, 170]], "#7a4526");
+    veelhoek([[90, 160], [118, 65], [402, 65], [430, 160]], "#4d2a18");
+    for (let i = 0; i < 16; i++) cirkel(85 + i * 23, 195 - Math.sin(i / 15 * 3.14) * 42 - toeval(i) * 12, 23, i % 3 ? "#ffd23f" : "#ffe98a");
+    c.fillStyle = "#a35f33";
+    c.fillRect(50, 205, 420, 225);
+    c.fillStyle = "#7a4526";
+    c.fillRect(50, 285, 420, 12);
+    c.fillRect(50, 360, 420, 12);
+    c.fillStyle = "#ffc93c";
+    c.fillRect(50, 205, 420, 26);
+    c.fillRect(85, 205, 32, 225);
+    c.fillRect(403, 205, 32, 225);
+    c.fillRect(225, 215, 70, 80);
+    cirkel(260, 250, 12, "#4d2a18");
+  });
+}
+
+function schelpen() {
+  return plaatje(440, 240, () => {
+    const s = [];
+    for (let i = 0; i < 10; i++) {
+      const r = i % 2 ? 38 : 92;
+      s.push([115 + Math.cos(i * 0.628 - 1.57) * r, 140 + Math.sin(i * 0.628 - 1.57) * r]);
+    }
+    c.strokeStyle = "#ff8b4d";
+    c.lineJoin = "round";
+    c.lineWidth = 26;
+    veelhoek(s, "#ff8b4d");
+    c.stroke();
+    for (const p of s) cirkel((p[0] + 115) / 2, (p[1] + 140) / 2, 6, "#ffd0a8");
+    c.fillStyle = "#ffb8d6";
+    c.beginPath();
+    c.moveTo(330, 232);
+    c.bezierCurveTo(200, 150, 250, 50, 330, 60);
+    c.bezierCurveTo(410, 50, 460, 150, 330, 232);
+    c.fill();
+    c.strokeStyle = "#e884b2";
+    c.lineWidth = 6;
+    for (let i = -2; i <= 2; i++) {
+      c.beginPath();
+      c.moveTo(330, 228);
+      c.lineTo(330 + i * 32, 78 + Math.abs(i) * 14);
+      c.stroke();
+    }
+  });
+}
+
+// ---------- DE WERELDEN ----------
+// dingen: [plaatje, grootte, afstand tot het midden]
+const WERELDEN = {
+  bos: {
+    lucht: plaatje(1080, 1920, luchtBos),
+    grond: ["#2c8a72", "#267d69"], mist: "#8a6bb8",
+    weg: "#231a4d", rand: "#ffd9f0", links: "#ff4f6d", rechts: "#35b6ff",
+    stip: "#fff3a0",
+    groot: [
+      [spar("#1f7f78", "#2b9a86", "#43b893"), 1.15, 1000],
+      [spar("#3d5fae", "#4f7bc9", "#6f9fe0"), 1.0, 1050],
+      [spar("#9a4fa8", "#bd68bd", "#e08fce"), 1.1, 1100]
+    ],
+    klein: [
+      [paddenstoel("#ff5277", "rgba(255,100,140,0.5)"), 0.75, 680],
+      [lantaarn("rgba(255,220,120,0.75)", "#3a2458"), 0.72, 590],
+      [paddenstoel("#38c9e8", "rgba(80,220,255,0.55)"), 0.6, 640],
+      [bloemen(), 0.8, 620],
+      [paddenstoel("#b678ff", "rgba(190,130,255,0.55)"), 0.95, 730]
+    ]
+  },
+  stad: {
+    lucht: plaatje(1080, 1920, luchtStad),
+    grond: ["#1a0b45", "#210f52"], mist: "#b03a92", raster: "#b13cff",
+    weg: "#100a2c", rand: "#ffffff", links: "#19e3ff", rechts: "#ff4d9d",
+    stip: "#ff9ae0",
+    groot: [
+      [gebouw(3, "#4a1f96", "#2a1062", "#ff4fb0"), 1.25, 1250],
+      [gebouw(8, "#263a9c", "#141f66", "#2fe6ff"), 1.0, 1200],
+      [gebouw(15, "#7a1f86", "#430f55", "#ffc14d"), 1.45, 1350]
+    ],
+    klein: [
+      [neonPalm(["#1fd6c0", "#17a9b8", "#38f2c8"], "#7a3bb5", "#ff4fb0"), 0.85, 690],
+      [lantaarn("rgba(90,230,255,0.75)", "#3b2a7a"), 0.85, 590],
+      [neonPalm(["#ff5fb4", "#d13fa8", "#ff86c8"], "#4b3bb5", "#ffd24d"), 0.8, 690]
+    ]
+  },
+  strand: {
+    lucht: plaatje(1080, 1920, luchtStrand),
+    grond: ["#f7cf8c", "#f1c37d"], mist: "#ffc597",
+    weg: "#57407f", rand: "#fff6e0", links: "#ff4778", rechts: "#ffc62e",
+    stip: "#ffffff",
+    groot: [
+      [neonPalm(["#2fae6b", "#208f62", "#58c86f"], "#a5673f", "#6b3a26"), 1.15, 900],
+      [neonPalm(["#3cb878", "#259468", "#7ad27a"], "#b3754a", "#6b3a26"), 0.95, 980],
+      [neonPalm(["#28a077", "#1d8268", "#4fc08a"], "#99593a", "#6b3a26"), 1.3, 1000]
+    ],
+    klein: [
+      [parasol("#ff5470", "#fff8ea"), 0.95, 800],
+      [strandbal(), 0.75, 610],
+      [surfplank("#25b5c9", "#ffd84d"), 0.8, 620],
+      [parasol("#2f9fe0", "#ffe58a"), 0.9, 800],
+      [surfplank("#ff7a59", "#fff8ea"), 0.85, 640]
+    ]
+  },
+  winter: {
+    lucht: plaatje(1080, 1920, luchtWinter),
+    grond: ["#e6f1fc", "#d3e4f6"], mist: "#a9c8ec",
+    weg: "#26396f", rand: "#ffffff", links: "#ff4d63", rechts: "#2fc98a",
+    stip: "#ffffff", valt: true,
+    groot: [
+      [sneeuwSpar("#3c8a86", "#2c6d74"), 1.1, 950],
+      [huisje("#d98a6a", "#a8604f"), 1.05, 1080],
+      [sneeuwSpar("#4a7fb0", "#376595"), 0.95, 960],
+      [huisje("#7f9bd6", "#5f78b3"), 1.0, 1080]
+    ],
+    klein: [
+      [sneeuwpop(), 0.8, 670],
+      [lantaarn("rgba(255,215,120,0.8)", "#2c3a66"), 0.75, 590],
+      [cadeaus(), 0.65, 640],
+      [sneeuwSpar("#57a596", "#3f8580"), 0.6, 720]
+    ]
+  },
+  ruimte: {
+    lucht: plaatje(1080, 1920, luchtRuimte),
+    grond: ["#4a2a7a", "#412370"], mist: "#7d2f8c",
+    weg: "#0d0a2b", rand: "#c9b8ff", links: "#ff7a3d", rechts: "#4de0ff",
+    stip: "#ffe9b0",
+    groot: [
+      [raket(), 1.1, 960],
+      [ufo(), 1.1, 1000],
+      [kristal("#ff9be0", "#ffd0f2", "#c94fae", "rgba(255,120,220,0.5)"), 1.2, 950]
+    ],
+    klein: [
+      [kristal("#7df3ff", "#d2fcff", "#2f9fd0", "rgba(90,230,255,0.5)"), 0.65, 680],
+      [maansteen(), 0.8, 670],
+      [kristal("#b9a0ff", "#e3d8ff", "#6f4fd0", "rgba(170,130,255,0.5)"), 0.7, 690]
+    ]
+  },
+  snoep: {
+    lucht: plaatje(1080, 1920, luchtSnoep),
+    grond: ["#ffc2dc", "#ffb0d0"], mist: "#fff0d6",
+    weg: "#6b3a78", rand: "#fffaf2", links: "#ff3f7f", rechts: "#2fc4e8",
+    stip: "#ffffff",
+    groot: [
+      [lolly("#ff5a86", "#fffaf2"), 1.05, 880],
+      [lolly("#5cc3ee", "#fff2a8"), 0.95, 900],
+      [cupcake("#ff9cc4", "#7a5bd0"), 1.3, 1000],
+      [lolly("#a07bff", "#ffd0ec"), 1.1, 920]
+    ],
+    klein: [
+      [zuurstok("#ff4766"), 0.7, 660],
+      [gomsnoep(), 0.75, 670],
+      [cupcake("#a8ecd0", "#ff7fa8"), 0.65, 690],
+      [zuurstok("#38c98f"), 0.65, 660]
+    ]
+  },
+  zee: {
+    lucht: plaatje(1080, 1920, luchtZee),
+    grond: ["#3f9fae", "#3793a5"], mist: "#0f4f94",
+    weg: "#0f2f66", rand: "#fff1c9", links: "#ff6a5c", rechts: "#ffd23f",
+    stip: "#d8fbff",
+    groot: [
+      [koraal("#ff6f91", "#ffc0cf"), 1.2, 960],
+      [zeewier("#2fbf8a", "#1f9a78"), 1.0, 900],
+      [koraal("#a86bff", "#dcc2ff"), 1.05, 950],
+      [kwal("#ff9be6"), 1.1, 920]
+    ],
+    klein: [
+      [koraal("#ff9a4d", "#ffd9b0"), 0.55, 690],
+      [schatkist(), 0.75, 700],
+      [schelpen(), 0.7, 650],
+      [zeewier("#48d3a0", "#2aa587"), 0.55, 650]
+    ]
+  }
+};
+
+function tekenDing(ding, kant, z) {
+  const p = ding[0];
+  const s = ding[1] / z;
+  const x = schermX(ding[2] * kant, z);
+  const b = p.width * s;
+  if (x + b < 0 || x - b > 1080) return;
+  c.globalAlpha = Math.min(1, (VER - z) / 3);
+  if (kant > 0) {
+    c.drawImage(p, x - b / 2, schermY(z) - p.height * s, b, p.height * s);
+  } else {
+    // spiegelen voor de linkerkant
+    c.save();
+    c.translate(x, 0);
+    c.scale(-1, 1);
+    c.drawImage(p, -b / 2, schermY(z) - p.height * s, b, p.height * s);
+    c.restore();
+  }
+  c.globalAlpha = 1;
+}
+
+function tekenWereld(w, t) {
+  const afstand = t * SNELHEID;
+  c.drawImage(w.lucht, -60, -71, 1200, 2133);
+  tekenStralen(w, t);
+
+  // grond met strepen die naar je toe komen
+  c.fillStyle = w.grond[0];
+  c.fillRect(-100, HORIZON, 1280, 2000 - HORIZON);
+  const eerste = Math.floor(afstand);
+  for (let i = eerste + 24; i >= eerste - 1; i--) {
+    const z1 = Math.max(0.45, i - afstand);
+    const z2 = i + 1 - afstand;
+    if (z2 <= 0.45) continue;
+    if (i % 2 === 0) vlak(-9000, 9000, z1, z2, w.grond[1]);
+    if (w.raster && i - afstand > 0.45) {
+      c.fillStyle = w.raster;
+      c.globalAlpha = 0.6;
+      c.fillRect(0, schermY(z1), 1080, Math.max(1.5, 5 / z1));
+      c.globalAlpha = 1;
+    }
+  }
+  if (w.raster) {
+    c.globalAlpha = 0.45;
+    for (let x = 700; x < 9000; x += 350) {
+      vlak(x, x + 8, 0.45, 25, w.raster);
+      vlak(-x - 8, -x, 0.45, 25, w.raster);
+    }
+    c.globalAlpha = 1;
+  }
+  // mist bij de horizon
+  c.fillStyle = verloop(HORIZON, HORIZON + 190, [w.mist, w.mist + "00"]);
+  c.fillRect(0, HORIZON, 1080, 190);
+
+  tekenWeg(w, t, afstand);
+
+  // bomen, huizen, ... van ver naar dichtbij
+  const plek = Math.floor(afstand / 0.8);
+  for (let i = plek + 18; i >= plek; i--) {
+    const z = i * 0.8 - afstand;
+    if (z < 0.4 || z > VER) continue;
+    const lijst = i % 2 === 0 ? w.groot : w.klein;
+    tekenDing(lijst[Math.floor(toeval(i) * lijst.length)], -1, z);
+    tekenDing(lijst[Math.floor(toeval(i + 500) * lijst.length)], 1, z);
+  }
+
+  // zwevende lichtjes
+  for (let i = 0; i < 26; i++) {
+    const x = toeval(i) * 1080 + Math.sin(t * 0.8 + i) * 40;
+    const weg = (toeval(i + 40) * 1100 + t * (w.valt ? 130 : 45)) % 1100;
+    const y = w.valt ? 400 + weg : 1500 - weg;   // sneeuw valt, de rest zweeft omhoog
+    if (x > 260 && x < 820 && y > 800) continue;
+    c.globalAlpha = 0.35 + 0.35 * Math.sin(t * 3 + i * 2);
+    cirkel(x, y, 9, w.stip);
+    c.globalAlpha = 0.9;
+    cirkel(x, y, 3.5, w.stip);
+  }
+  c.globalAlpha = 1;
+}
+
+function tekenWeg(w, t, afstand) {
+  vlak(-475, 475, 0.45, 40, "rgba(10,5,40,0.35)");
+  vlak(-450, 450, 0.45, 40, w.rand);
+  vlak(-432, 432, 0.45, 40, w.weg);
+
+  // gekleurde banen, lichter als je net gestapt hebt
+  c.globalAlpha = 0.22 + 0.25 * gestapt("L", t);
+  vlak(-432, -58, 0.45, 40, w.links);
+  c.globalAlpha = 0.22 + 0.25 * gestapt("R", t);
+  vlak(58, 432, 0.45, 40, w.rechts);
+
+  c.globalAlpha = 0.28;
+  for (let i = Math.ceil(afstand); i < afstand + VER; i++) {
+    const z = i - afstand;
+    if (z > 0.45) vlak(-432, 432, z, z + 0.01, "white");
+  }
+  c.globalAlpha = 1;
+  vlak(-64, -54, 0.45, 40, w.links);
+  vlak(54, 64, 0.45, 40, w.rechts);
+}
+
+// ---------- TEGELS EN VOETEN ----------
+let noten = [];           // { t: seconden, voet: "L" of "R" }, met eind erbij = inhouden
+let drops = [];           // momenten waarop de muziek losbarst
+let duur = 45;
+
+// Geeft 1 op het moment van de tik en zakt snel naar 0
+function gestapt(voet, t) {
+  let hoogste = 0;
+  for (const n of noten) {
+    if (n.voet !== voet || t < n.t) continue;
+    if (n.eind && t < n.eind) return 1;            // voet blijft ingedrukt
+    const geleden = t - (n.eind || n.t);
+    if (geleden < 0.22) {
+      hoogste = Math.max(hoogste, 1 - geleden / 0.22);
+    }
+  }
+  return hoogste;
+}
+
+function tekenTegel(n, z, w) {
+  const links = n.voet === "L";
+  const x1 = links ? -418 : 74;
+  const x2 = links ? -74 : 418;
+  const kleur = links ? w.links : w.rechts;
+  const dik = 34 / z;
+  const achter = z + 0.17;
+  c.globalAlpha = Math.min(1, (VER - 2 - z) / 2);
+  // dubbele tegel: balk ertussen
+  if (n.dubbel && links) vlak(-74, 74, z + 0.05, z + 0.12, "white");
+  // voorkant
+  c.fillStyle = kleur;
+  c.fillRect(schermX(x1, z), schermY(z) - dik, (x2 - x1) / z, dik);
+  c.fillStyle = "rgba(20,5,50,0.4)";
+  c.fillRect(schermX(x1, z), schermY(z) - dik, (x2 - x1) / z, dik);
+  // bovenkant
+  c.save();
+  c.translate(0, -dik);
+  vlak(x1, x2, z, achter, "white");
+  vlak(x1 + 12, x2 - 12, z + 0.018, achter - 0.015, kleur);
+  // pijltje
+  const mx = (x1 + x2) / 2;
+  c.strokeStyle = "white";
+  c.lineWidth = 13 / z;
+  c.lineCap = "round";
+  c.lineJoin = "round";
+  c.beginPath();
+  c.moveTo(schermX(mx - 40, z), schermY(z + 0.115));
+  c.lineTo(schermX(mx, z), schermY(z + 0.055));
+  c.lineTo(schermX(mx + 40, z), schermY(z + 0.115));
+  c.stroke();
+  c.restore();
+  c.globalAlpha = 1;
+}
+
+// Lange tegel: voet ingedrukt houden tot het einde
+function tekenLang(n, t, w) {
+  const links = n.voet === "L";
+  const x1 = links ? -385 : 107;
+  const x2 = links ? -107 : 385;
+  const z1 = Math.max(1, 1 + (n.t - t) * SNELHEID);
+  const z2 = Math.min(VER - 2, 1 + (n.eind - t) * SNELHEID);
+  if (z2 <= z1) return;
+  const bezet = t >= n.t;
+  c.globalAlpha = Math.min(1, (VER - 2 - z1) / 2) * (bezet ? 0.95 : 0.7);
+  vlak(x1, x2, z1, z2, "white");
+  vlak(x1 + 14, x2 - 14, z1, z2, links ? w.links : w.rechts);
+  // strepen die meebewegen
+  c.globalAlpha = c.globalAlpha * 0.4;
+  for (let s = n.t + 0.12; s < n.eind; s += 0.12) {
+    const z = 1 + (s - t) * SNELHEID;
+    if (z > z1 && z + 0.07 < z2) vlak(x1 + 50, x2 - 50, z, z + 0.07, "white");
+  }
+  c.globalAlpha = 1;
+}
+
+// Vonken en tekst zolang je moet inhouden
+function tekenInhouden(t, w) {
+  for (const n of noten) {
+    if (!n.eind || t < n.t || t > n.eind) continue;
+    const kant = n.voet === "L" ? -1 : 1;
+    const kleur = kant < 0 ? w.links : w.rechts;
+    const x = MIDDEN + kant * 246;
+    for (let i = 0; i < 16; i++) {
+      const p = (t * 2 + toeval(i)) % 1;
+      c.globalAlpha = 1 - p;
+      cirkel(x + (toeval(i + 60) - 0.5) * 380, 1200 - p * 280, 12 * (1 - p) + 2, i % 2 === 0 ? "white" : kleur);
+    }
+    c.globalAlpha = 1;
+    // balkje dat leegloopt
+    const over = (n.eind - t) / (n.eind - n.t);
+    c.fillStyle = "#1a1030";
+    c.beginPath();
+    c.roundRect(x - 150, 1194, 300, 32, 16);
+    c.fill();
+    c.fillStyle = "white";
+    c.fillRect(x - 138, 1203, 276 * over, 14);
+    tekst("INHOUDEN!", x, 1110, 54 + Math.sin(t * 14) * 3, "white", 290);
+  }
+}
+
+// ---------- SPECIALE EFFECTEN ----------
+// Hoe lang geleden was de laatste drop?
+function sindsDrop(t) {
+  let geleden = 999;
+  for (const d of drops) if (t >= d) geleden = t - d;
+  return geleden;
+}
+
+// Hoe lang geleden was de laatste dubbele tegel?
+function sindsSamen(t) {
+  let geleden = 999;
+  for (const n of noten) if (n.dubbel && t >= n.t) geleden = t - n.t;
+  return geleden;
+}
+
+// Beeld schudt en zoomt even in
+function camera(t) {
+  const drop = Math.max(0, 1 - sindsDrop(t) / 0.7);
+  const samen = Math.max(0, 1 - sindsSamen(t) / 0.3);
+  const kracht = drop * 26 + samen * 9;
+  const zoom = 1 + drop * 0.09 + samen * 0.025;
+  c.translate(MIDDEN + Math.sin(t * 71) * kracht, 960 + Math.sin(t * 93) * kracht);
+  c.scale(zoom, zoom);
+  c.translate(-MIDDEN, -960);
+}
+
+// Lichtstralen in de lucht na de drop
+function tekenStralen(w, t) {
+  const geleden = sindsDrop(t);
+  if (geleden > 5) return;
+  const druk = Math.max(gestapt("L", t), gestapt("R", t));
+  const sterkte = Math.min(1, (5 - geleden) / 1.5) * (0.22 + 0.15 * druk);
+  for (let i = 0; i < 12; i++) {
+    const hoek = Math.PI + (i + 0.5) / 12 * Math.PI + Math.sin(t * 1.2) * 0.13;
+    c.globalAlpha = sterkte;
+    veelhoek([
+      [MIDDEN, HORIZON],
+      [MIDDEN + Math.cos(hoek - 0.06) * 1300, HORIZON + Math.sin(hoek - 0.06) * 1300],
+      [MIDDEN + Math.cos(hoek + 0.06) * 1300, HORIZON + Math.sin(hoek + 0.06) * 1300]
+    ], i % 3 === 0 ? "white" : (i % 3 === 1 ? w.links : w.rechts));
+  }
+  c.globalAlpha = 1;
+}
+
+function tekenSamen(w, t) {
+  const p = sindsSamen(t) / 0.6;
+  if (p > 1) return;
+  // lichtzuil boven elk vak
+  for (const kant of [-1, 1]) {
+    const x = MIDDEN + kant * 246;
+    const g = c.createLinearGradient(0, 1210, 0, 500);
+    g.addColorStop(0, kant < 0 ? w.links : w.rechts);
+    g.addColorStop(1, "rgba(255,255,255,0)");
+    c.fillStyle = g;
+    c.globalAlpha = (1 - p) * 0.7;
+    const b = 170 * (1 - p * 0.6);
+    c.fillRect(x - b, 500, b * 2, 710);
+  }
+  // bliksem tussen de 2 vakken
+  c.globalAlpha = 1 - p;
+  c.lineJoin = "round";
+  for (const lijn of [[26, "#ffe08a"], [10, "white"]]) {
+    c.strokeStyle = lijn[1];
+    c.lineWidth = lijn[0] * (1 - p);
+    c.beginPath();
+    for (let i = 0; i <= 8; i++) {
+      const hoogte = i === 0 || i === 8 ? 0 : (toeval(i + Math.floor(t * 20) * 9) - 0.5) * 120;
+      c.lineTo(MIDDEN - 246 + i * 61.5, 1210 + hoogte);
+    }
+    c.stroke();
+  }
+  c.globalAlpha = Math.min(1, (1 - p) * 2);
+  if (sindsDrop(t) > 1) tekst("SAMEN!", MIDDEN, 1040 - p * 60, 120, "#ffe08a");
+  c.globalAlpha = 1;
+}
+
+function tekenDrop(w, t) {
+  // vlak voor de drop wordt het donkerder
+  for (const d of drops) {
+    const nog = d - t;
+    if (nog > 0 && nog < 1.5) {
+      c.fillStyle = "rgba(10,0,35," + 0.5 * (1 - nog / 1.5) + ")";
+      c.fillRect(-100, -100, 1280, 2120);
+    }
+  }
+  const geleden = sindsDrop(t);
+  if (geleden > 4) return;
+  // schokgolven
+  for (let i = 0; i < 3; i++) {
+    const p = (geleden - i * 0.14) / 0.9;
+    if (p < 0 || p > 1) continue;
+    c.globalAlpha = 1 - p;
+    c.strokeStyle = ["white", w.links, w.rechts][i];
+    c.lineWidth = 50 * (1 - p);
+    c.beginPath();
+    c.arc(MIDDEN, 1210, 60 + p * 1300, 0, 7);
+    c.stroke();
+  }
+  // confetti
+  const kleuren = [w.links, w.rechts, "#ffe08a", "white", "#7dff9b"];
+  c.globalAlpha = Math.min(1, 4 - geleden);
+  for (let i = 0; i < 110; i++) {
+    const kant = i % 2 === 0 ? -1 : 1;
+    const x = MIDDEN + kant * (560 - geleden * (100 + toeval(i) * 420) * Math.exp(-geleden * 0.4));
+    const y = 1150 - geleden * (700 + toeval(i + 200) * 1300) + 430 * geleden * geleden;
+    c.save();
+    c.translate(x, y);
+    c.rotate(geleden * 6 + i);
+    c.scale(1, Math.sin(geleden * 9 + i));
+    c.fillStyle = kleuren[i % 5];
+    c.fillRect(-13, -9, 26, 18);
+    c.restore();
+  }
+  // 1 zachte flits
+  if (geleden < 0.35) {
+    c.globalAlpha = 0.7 * (1 - geleden / 0.35);
+    c.fillStyle = "white";
+    c.fillRect(-100, -100, 1280, 2120);
+  }
+  c.globalAlpha = 1;
+}
+
+function tekenVak(kant, kleur, druk) {
+  const x = MIDDEN + kant * 246 - 165;
+  c.beginPath();
+  c.roundRect(x, 1158, 330, 104, 26);
+  c.fillStyle = "rgba(10,5,40,0.45)";
+  c.fill();
+  c.globalAlpha = 0.15 + 0.75 * druk;
+  c.fillStyle = kleur;
+  c.fill();
+  c.globalAlpha = 1;
+  c.lineWidth = 18;
+  c.strokeStyle = "rgba(15,8,45,0.75)";
+  c.stroke();
+  c.lineWidth = 9;
+  c.strokeStyle = druk > 0.3 ? "white" : kleur;
+  c.stroke();
+}
+
+function tekenVonken(kant, kleur, t, voet) {
+  for (const n of noten) {
+    const geleden = t - n.t;
+    if (n.voet !== voet || geleden < 0 || geleden > 0.45) continue;
+    const p = geleden / 0.45;
+    const x = MIDDEN + kant * 246;
+    c.globalAlpha = 1 - p;
+    c.strokeStyle = kleur;
+    c.lineWidth = 16 * (1 - p);
+    c.beginPath();
+    c.ellipse(x, 1210, 170 + 130 * p, 50 + 70 * p, 0, 0, 7);
+    c.stroke();
+    for (let i = 0; i < 12; i++) {
+      const hoek = Math.PI + (i + 0.5) / 12 * Math.PI;
+      const ver = 90 + 250 * p * (0.6 + 0.4 * toeval(i + n.t * 10));
+      const px = x + Math.cos(hoek) * ver;
+      const py = 1190 + Math.sin(hoek) * ver + 170 * p * p;
+      cirkel(px, py, 13 * (1 - p) + 2, i % 2 === 0 ? "white" : kleur);
+    }
+  }
+  c.globalAlpha = 1;
+}
+
+// druk = 0: gewone voet, druk = 1: tenen helemaal gekruld
+function tekenVoet(kant, kleur, druk, t) {
+  c.save();
+  const wiebel = Math.sin(t * 4 + kant) * 4;
+  c.translate(MIDDEN + kant * 250, 1480 + wiebel);
+  ovaal(0, 165 - wiebel, 165, 30, "rgba(10,5,40,0.45)");
+  c.scale(kant * (1 + druk * 0.07), 1 - druk * 0.07);
+  // Vanaf hier is links op het canvas = grote teen
+  const lijn = "#1a1030";
+  c.lineJoin = "round";
+
+  function zool() {
+    c.beginPath();
+    c.moveTo(-88, -70);
+    c.bezierCurveTo(-118, 10, -62, 50, -72, 110);
+    c.bezierCurveTo(-78, 190, 72, 190, 74, 110);
+    c.bezierCurveTo(76, 50, 122, 10, 108, -50);
+    c.bezierCurveTo(90, -120, -60, -130, -88, -70);
+  }
+  // [x, y, breedte, hoogte]
+  const tenen = [[-66, -130, 44, 52], [-6, -146, 31, 43], [42, -130, 28, 38], [82, -104, 25, 33], [111, -70, 21, 28]];
+  function teen(d) {
+    c.beginPath();
+    c.ellipse(d[0], d[1] + druk * 50, d[2] * (1 + druk * 0.12), d[3] * (1 - druk * 0.42), 0, 0, 7);
+  }
+  // donkere rand
+  c.strokeStyle = lijn;
+  c.lineWidth = 24;
+  zool();
+  c.stroke();
+  for (const d of tenen) { teen(d); c.stroke(); }
+  // kleur
+  c.fillStyle = kleur;
+  zool();
+  c.fill();
+  c.save();
+  c.clip();
+  ovaal(118, 70, 72, 210, "rgba(30,0,80,0.16)");
+  ovaal(-45, -62, 40, 20, "rgba(255,255,255,0.45)");
+  c.restore();
+  ovaal(4, 112, 44, 36, "rgba(255,255,255,0.22)");
+  for (const d of tenen) {
+    teen(d);
+    c.strokeStyle = lijn;
+    c.lineWidth = 9;
+    c.stroke();
+    c.fillStyle = kleur;
+    c.fill();
+    // nagel, verdwijnt als de teen krult
+    if (druk < 0.6) {
+      ovaal(d[0], d[1] - d[3] * 0.38 + druk * 40, d[2] * 0.58, d[3] * 0.36 * (1 - druk), "rgba(255,255,255,0.88)");
+    }
+  }
+  c.restore();
+}
+
+// ---------- HELE BEELD ----------
+function levelOp(t) {
+  if (el("level").value !== "alles") return Number(el("level").value);
+  return Math.max(0, Math.min(2, Math.floor(t / duur * 3)));
+}
+
+function teken(t) {
+  const w = WERELDEN[el("wereld").value];
+  const drukL = gestapt("L", t);
+  const drukR = gestapt("R", t);
+  c.save();
+  camera(t);
+  tekenWereld(w, t);
+  tekenVak(-1, w.links, drukL);
+  tekenVak(1, w.rechts, drukR);
+
+  for (let i = noten.length - 1; i >= 0; i--) {
+    const z = 1 + (noten[i].t - t) * SNELHEID;
+    if (noten[i].eind && z < VER - 2) tekenLang(noten[i], t, w);
+    if (z >= 1 && z < VER - 2) tekenTegel(noten[i], z, w);
+  }
+  tekenVonken(-1, w.links, t, "L");
+  tekenVonken(1, w.rechts, t, "R");
+  tekenSamen(w, t);
+  tekenVoet(-1, w.links, drukL, t);
+  tekenVoet(1, w.rechts, drukR, t);
+  tekst("LINKS", MIDDEN - 250, 1700, 54, w.links);
+  tekst("RECHTS", MIDDEN + 250, 1700, 54, w.rechts);
+
+  tekenInhouden(t, w);
+  tekenDrop(w, t);
+  c.restore();
+
+  // teller
+  let gedaan = 0;
+  for (const n of noten) if (n.t <= t) gedaan++;
+  const plop = Math.max(drukL, drukR);
+  tekst(gedaan, MIDDEN, 1470, 84 + plop * 14, "white", 190);
+  tekst("/ " + noten.length, MIDDEN, 1545, 42, "#ffe08a");
+
+  // titel, balk en level
+  // TikTok snijdt op veel telefoons links en rechts zo'n 100 pixels af,
+  // dus alles wat belangrijk is staat tussen 130 en 950
+  tekst(el("titel").value.toUpperCase(), MIDDEN, 232, 96, "white", 760);
+  const deel = Math.max(0, Math.min(1, t / duur));
+  c.fillStyle = "#1a1030";
+  c.beginPath();
+  c.roundRect(180, 308, 720, 34, 17);
+  c.fill();
+  if (deel > 0.02) {
+    c.fillStyle = w.rechts;
+    c.beginPath();
+    c.roundRect(187, 315, 706 * deel, 20, 10);
+    c.fill();
+  }
+  cirkel(187 + 706 * deel, 325, 20, "white");
+  const nu = levelOp(t);
+  tekst(LEVELS[nu], MIDDEN, 394, 58, LEVELKLEUR[nu]);
+
+  // aftellen
+  if (bezig && t < 2.4) {
+    const cijfer = 3 - Math.floor(Math.max(0, t) / 0.8);
+    const p = (Math.max(0, t) % 0.8) / 0.8;
+    c.globalAlpha = Math.min(1, (1 - p) * 3);
+    tekst(cijfer, MIDDEN, 860, 330 - p * 90, "white");
+    c.globalAlpha = 1;
+  }
+  // nieuw level
+  if (el("level").value === "alles") {
+    for (let i = 1; i < 3; i++) {
+      const geleden = t - duur / 3 * i;
+      if (geleden > 0 && geleden < 1.4) {
+        c.globalAlpha = Math.min(1, (1.4 - geleden) * 3);
+        const extra = Math.max(0, 0.2 - geleden) * 500;
+        tekst(LEVELS[i] + "!", MIDDEN, 515, 125 + extra, LEVELKLEUR[i], 760);
+        c.globalAlpha = 1;
+      }
+    }
+  }
+  if (bezig && t > duur - 1.3) tekst("KLAAR!", MIDDEN, 820, 190, "#ffe08a", 760);
+}
+
+// ---------- BEATS ZOEKEN ----------
+// Laat alleen lage, midden of hoge tonen over en meet waar het geluid ineens harder wordt.
+// Resultaat: 100 getallen per seconde.
+async function pieken(soort, freq) {
+  const start = Number(el("start").value);
+  const ctx = new OfflineAudioContext(1, Math.ceil(duur * 22000), 22000);
+  const bron = ctx.createBufferSource();
+  bron.buffer = lied;
+  const filter = ctx.createBiquadFilter();
+  filter.type = soort;
+  filter.frequency.value = freq;
+  bron.connect(filter);
+  filter.connect(ctx.destination);
+  bron.start(0, start, duur);
+  const geluid = (await ctx.startRendering()).getChannelData(0);
+
+  const hard = [];
+  const energie = [];
+  for (let i = 0; i + 220 <= geluid.length; i += 220) {
+    let som = 0;
+    for (let j = 0; j < 220; j++) som += geluid[i + j] * geluid[i + j];
+    energie.push(som);
+    hard.push(Math.log(1 + 1000 * som / 220));
+  }
+  const uit = hard.map((h, i) => i < 2 ? 0 : Math.max(0, h - hard[i - 2]));
+  let gemiddeld = 0.0001;
+  for (const u of uit) gemiddeld += u / uit.length;
+  const normaal = gemiddelde(energie, 0, energie.length) + 0.0001;
+  return { piek: uit.map(u => u / gemiddeld), kracht: energie.map(e => e / normaal) };
+}
+
+function gemiddelde(lijst, van, tot) {
+  let som = 0;
+  let aantal = 0;
+  for (let i = Math.max(0, van); i < Math.min(lijst.length, tot); i++) {
+    som += lijst[i];
+    aantal++;
+  }
+  return aantal > 0 ? som / aantal : 0;
+}
+
+// Een drop = de muziek is ineens veel harder dan de 2 seconden ervoor. Hoogstens 2 per video.
+function zoekDrops(beats, hard) {
+  const normaal = gemiddelde(hard, 0, hard.length);
+  const kandidaten = [];
+  for (const b of beats) {
+    if (b / 100 < Math.max(4, duur * 0.2) || b / 100 > duur - 3) continue;
+    const sprong = gemiddelde(hard, b, b + 200) - gemiddelde(hard, b - 200, b);
+    if (sprong > normaal * 0.5) kandidaten.push({ b: b, sprong: sprong });
+  }
+  kandidaten.sort((x, y) => y.sprong - x.sprong);
+  const gevonden = [];
+  for (const k of kandidaten) {
+    if (gevonden.length < 2 && gevonden.every(g => Math.abs(g - k.b) > 800)) gevonden.push(k.b);
+  }
+  return gevonden.sort((x, y) => x - y);
+}
+
+// Kies per 8 beats het rustigste plekje om in te houden
+function zoekInhouden(beats, alles, tempo, dropBeats) {
+  const lang = tempo < 42 ? 4 : 2;     // hoeveel beats inhouden
+  const gevonden = {};                 // beat -> einde
+  for (let b = 0; b + 8 <= beats.length; b += 8) {
+    let beste = -1;
+    let rust = Infinity;
+    for (let k = b; k < b + 6; k++) {
+      const eind = beats[k + lang];
+      if (!eind || beats[k] / 100 < duur * 0.2 || eind / 100 > duur - 1.5) continue;
+      if (dropBeats.some(d => d > beats[k] - 100 && d < eind + 30)) continue;
+      const drukte = gemiddelde(alles, beats[k] + 8, eind);
+      if (drukte < rust) {
+        rust = drukte;
+        beste = k;
+      }
+    }
+    if (beste >= 0) gevonden[beats[beste]] = beats[beste + lang];
+  }
+  return gevonden;
+}
+
+// Hoeveel stappen (van 0,01 sec) zit er tussen 2 beats?
+function zoekTempo(sterkte) {
+  let gemiddeld = 0;
+  for (const s of sterkte) gemiddeld += s / sterkte.length;
+  function lijktOp(schuif) {
+    let som = 0;
+    for (let i = schuif; i < sterkte.length; i++) {
+      som += (sterkte[i] - gemiddeld) * (sterkte[i - schuif] - gemiddeld);
+    }
+    return som / sterkte.length;
+  }
+  let beste = 50;
+  let besteScore = -Infinity;
+  for (let schuif = 33; schuif <= 100; schuif++) {
+    const verschil = Math.log2(schuif / 50);
+    const gewoon = Math.exp(-verschil * verschil * 1.5);   // rond 120 bpm is het meest gewoon
+    const score = (lijktOp(schuif) + 0.5 * lijktOp(schuif * 2)) * gewoon;
+    if (score > besteScore) {
+      besteScore = score;
+      beste = schuif;
+    }
+  }
+  return beste;
+}
+
+// Zoek de beste ketting van beats: harde pieken met steeds ongeveer dezelfde afstand
+function zoekBeats(sterkte, tempo) {
+  const score = [];
+  const vorige = [];
+  for (let i = 0; i < sterkte.length; i++) {
+    let beste = 0;
+    let van = -1;
+    for (let j = i - tempo * 2; j <= i - Math.round(tempo / 2); j++) {
+      if (j < 0) continue;
+      const fout = Math.log((i - j) / tempo);
+      const s = score[j] - 300 * fout * fout;
+      if (s > beste) {
+        beste = s;
+        van = j;
+      }
+    }
+    score.push(sterkte[i] + beste);
+    vorige.push(van);
+  }
+  let i = score.length - 1;
+  for (let j = Math.max(0, score.length - tempo); j < score.length; j++) {
+    if (score[j] > score[i]) i = j;
+  }
+  const beats = [];
+  while (i >= 0) {
+    beats.unshift(i);
+    i = vorige[i];
+  }
+  return beats;
+}
+
+function piekBij(lijst, i) {
+  let hoogste = 0;
+  for (let j = Math.round(i) - 3; j <= Math.round(i) + 3; j++) hoogste = Math.max(hoogste, lijst[j] || 0);
+  return hoogste;
+}
+
+// ---------- STEM LOSMAKEN MET AI ----------
+let scheider = null;       // de AI, wordt 1 keer geladen
+let stemKlank = null;      // het stukje met alleen de stem
+let stemVan = "";          // van welk stukje die stem is
+let aiGelukt = true;
+let rij = Promise.resolve();   // zorgt dat er maar 1 tegelijk bezig is
+
+// Knip het gekozen stukje uit het liedje en maak er een wav-bestand van
+async function knipWav() {
+  const ctx = new OfflineAudioContext(2, Math.ceil(duur * 44100), 44100);
+  const bron = ctx.createBufferSource();
+  bron.buffer = lied;
+  bron.connect(ctx.destination);
+  bron.start(0, Number(el("start").value), duur);
+  const uit = await ctx.startRendering();
+  const links = uit.getChannelData(0);
+  const rechts = uit.getChannelData(1);
+  const data = new DataView(new ArrayBuffer(44 + links.length * 4));
+  function woord(plek, w) { for (let i = 0; i < w.length; i++) data.setUint8(plek + i, w.charCodeAt(i)); }
+  woord(0, "RIFF");
+  data.setUint32(4, 36 + links.length * 4, true);
+  woord(8, "WAVEfmt ");
+  data.setUint32(16, 16, true);
+  data.setUint16(20, 1, true);
+  data.setUint16(22, 2, true);        // 2 kanalen
+  data.setUint32(24, 44100, true);
+  data.setUint32(28, 44100 * 4, true);
+  data.setUint16(32, 4, true);
+  data.setUint16(34, 16, true);       // 16 bits
+  woord(36, "data");
+  data.setUint32(40, links.length * 4, true);
+  for (let i = 0; i < links.length; i++) {
+    data.setInt16(44 + i * 4, Math.max(-1, Math.min(1, links[i])) * 32767, true);
+    data.setInt16(46 + i * 4, Math.max(-1, Math.min(1, rechts[i])) * 32767, true);
+  }
+  return new Blob([data], { type: "audio/wav" });
+}
+
+async function laadScheider() {
+  if (scheider) return;
+  zeg("AI laden (67 MB). Dit kan even duren...");
+  const ai = await import("https://cdn.jsdelivr.net/npm/web-audio-separation@0.3.1/dist/index.js");
+  const nieuw = ai.createSeparator("Kim_Vocal_2", {
+    common: {
+      logLevel: "error",
+      outputSingleStem: "vocals",
+      onProgress: p => { if (p.stage === "demixing") zeg("Stem losmaken van de muziek: " + Math.round(p.fraction * 100) + "%"); }
+    },
+    mdx: { executionProviders: navigator.gpu ? ["webgpu", "wasm"] : ["wasm"] }
+  });
+  await nieuw.loadModel();
+  scheider = nieuw;
+}
+
+// Geeft true als het gelukt is
+async function maakStemLos(mijnBeurt) {
+  const welke = liedNummer + "/" + el("start").value + "/" + duur;
+  if (stemVan === welke) return true;
+  if (mijnBeurt !== beurt) return false;
+  try {
+    const wav = URL.createObjectURL(await knipWav());
+    await laadScheider();
+    if (mijnBeurt !== beurt) return false;
+    zeg("Stem losmaken van de muziek: 0%");
+    scheider.primarySource = null;      // vorige resultaat vergeten
+    scheider.secondarySource = null;
+    const links = await scheider.separate(wav);
+    const bytes = await (await fetch(links[0])).arrayBuffer();
+    stemKlank = await audio.decodeAudioData(bytes);
+    stemVan = welke;
+    URL.revokeObjectURL(wav);
+    URL.revokeObjectURL(links[0]);
+    return true;
+  } catch (fout) {
+    console.error(fout);
+    return false;
+  }
+}
+
+// ---------- STEM ZOEKEN ----------
+// Hoe hard is de stem tussen 2 toonhoogtes? 100 getallen per seconde.
+async function haalStem(laagste, hoogste) {
+  const ctx = new OfflineAudioContext(1, Math.ceil(duur * 22000), 22000);
+  const bron = ctx.createBufferSource();
+  const onder = ctx.createBiquadFilter();
+  onder.type = "highpass";
+  onder.frequency.value = laagste;
+  const boven = ctx.createBiquadFilter();
+  boven.type = "lowpass";
+  boven.frequency.value = hoogste;
+  bron.connect(onder);
+  onder.connect(boven);
+  boven.connect(ctx.destination);
+  bron.buffer = stemKlank;
+  bron.start(0, 0, duur);
+  const midden = (await ctx.startRendering()).getChannelData(0);
+  const hard = [];
+  for (let i = 0; i + 220 <= midden.length; i += 220) {
+    let m = 0;
+    for (let j = i; j < i + 220; j++) m += midden[j] * midden[j];
+    hard.push(Math.log(1 + 1000 * m / 220));
+  }
+  return { midden: midden, hard: hard };
+}
+
+// Een stem heeft een toon: het geluid herhaalt zichzelf. Een drum is meer ruis.
+// 1 = duidelijke toon, 0 = ruis
+function hoeveelToon(geluid, i) {
+  const begin = i * 220;
+  let beste = 0;
+  for (let schuif = 40; schuif <= 260; schuif++) {   // tonen van 85 tot 550 Hz
+    let samen = 0;
+    let a = 0.000001;
+    let b = 0.000001;
+    for (let j = begin; j < begin + 900; j += 2) {
+      const x = geluid[j] || 0;
+      const y = geluid[j + schuif] || 0;
+      samen += x * y;
+      a += x * x;
+      b += y * y;
+    }
+    beste = Math.max(beste, samen / Math.sqrt(a * b));
+  }
+  return beste;
+}
+
+// Zoek waar een nieuwe lettergreep begint
+async function zoekStem() {
+  const laag = await haalStem(250, 900);
+  const hoog = await haalStem(900, 3500);
+  const alles = await haalStem(200, 3500);
+  const n = alles.hard.length;
+
+  const sprong = [];
+  for (let i = 0; i < n; i++) {
+    let som = 0;
+    for (const h of [laag.hard, hoog.hard]) {
+      // vergelijk het geluid erna met het geluid ervoor. Een drumtik is na 0,03 sec al bijna weg.
+      som += Math.max(0, gemiddelde(h, i + 3, i + 11) - gemiddelde(h, i - 7, i));
+    }
+    sprong.push(som);
+  }
+
+  const gevonden = [];
+  for (let i = 5; i < n - 12; i++) {
+    let isTop = sprong[i] > 0.05;
+    for (let j = i - 8; j <= i + 8; j++) {
+      if (sprong[j] > sprong[i] || (sprong[j] === sprong[i] && j < i)) isTop = false;
+    }
+    if (!isTop) continue;
+    const toon = hoeveelToon(alles.midden, i + 4);
+    if (toon < 0.5) continue;
+    gevonden.push({ i: i, kracht: sprong[i] * toon });
+  }
+  let gemiddeld = 0.0001;
+  for (const g of gevonden) gemiddeld += g.kracht / gevonden.length;
+  for (const g of gevonden) g.kracht = g.kracht / gemiddeld;
+  return { plekken: gevonden, hard: alles.hard };
+}
+
+// Kies welke lettergrepen een tegel worden
+function kiesStem(stem, inhouden) {
+  const meer = 2 - Number(el("aantal").value);
+  const plekken = stem.plekken.filter(p => p.kracht > 0.3);
+  const opKracht = plekken.slice().sort((x, y) => y.kracht - x.kracht);   // duidelijkste eerst
+  const gekozen = [];
+  for (const p of opKracht) {
+    const t = p.i / 100;
+    if (t < 2.4 || t > duur - 1.5) continue;
+    const lv = levelOp(t);
+    if (p.kracht < [0.9, 0.6, 0.42][lv] * meer) continue;
+    if (gekozen.some(g => Math.abs(g.t - t) < MINSTENS[lv])) continue;
+    gekozen.push({ t: t, i: p.i, kracht: p.kracht, soort: 0 });
+  }
+  gekozen.sort((x, y) => x.t - y.t);
+  gekozen.forEach((g, n) => g.bas = n % 2 === 0);   // links en rechts om de beurt
+
+  // inhouden als de zanger een lange noot aanhoudt
+  plekken.sort((x, y) => x.i - y.i);
+  for (const g of gekozen) {
+    if (g.t < duur * 0.2) continue;
+    const volgende = plekken.find(p => p.i > g.i && p.kracht > 0.45);   // trillen van de stem telt niet mee
+    const max = Math.min(volgende ? volgende.i - 15 : 99999, g.i + 250, duur * 100 - 150);
+    const begin = gemiddelde(stem.hard, g.i + 5, g.i + 20);
+    let eind = g.i + 20;
+    while (eind < max && gemiddelde(stem.hard, eind, eind + 5) > begin * 0.5) eind++;
+    if (eind - g.i >= 70) inhouden[g.i] = eind;
+  }
+  return gekozen;
+}
+
+const MINSTENS = [0.42, 0.24, 0.16];   // kortste tijd tussen 2 tegels, per level
+
+async function maakTegels(mijnBeurt) {
+  const laag = (await pieken("lowpass", 150)).piek;
+  const midden = (await pieken("bandpass", 800)).piek;
+  const hoog = (await pieken("highpass", 3000)).piek;
+  // een drop hoor je vooral aan diepe bas en scherpe hoge tonen, daar zit bijna geen stem
+  const diep = await pieken("lowpass", 70);
+  const scherp = await pieken("highpass", 7000);
+  const hard = diep.kracht.map((k, i) => k + scherp.kracht[i]);
+  const alles = laag.map((l, i) => l + midden[i] + hoog[i]);
+  const tempo = zoekTempo(alles);
+  const beats = zoekBeats(alles, tempo);
+  const alleDrops = zoekDrops(beats, hard);
+  const dropBeats = alleDrops.filter(d => !isWeg(d / 100));
+  const opStem = el("volg").value === "stem";
+  const inhouden = opStem ? {} : zoekInhouden(beats, alles, tempo, dropBeats);
+
+  // mogelijke plekken: op de beat (0), halverwege (1) en op een kwart (2)
+  const plekken = [];
+  let gemiddeld = 0;
+  for (let b = 0; b < beats.length; b++) {
+    gemiddeld += piekBij(alles, beats[b]) / beats.length;
+    const stap = b + 1 < beats.length ? beats[b + 1] - beats[b] : 0;
+    const speciaal = dropBeats.includes(beats[b]) || inhouden[beats[b]];
+    plekken.push({ i: beats[b], soort: speciaal ? -1 : 0 });   // -1 = moet er zeker in
+    if (stap > 0) {
+      plekken.push({ i: beats[b] + stap / 2, soort: 1 });
+      plekken.push({ i: beats[b] + stap / 4, soort: 2 });
+      plekken.push({ i: beats[b] + stap * 3 / 4, soort: 2 });
+    }
+  }
+
+  // hoe hard moet het zijn, per level: [beat, half, kwart]
+  const NODIG = [[0, 1.6, 9], [0, 0.55, 1.6], [0, 0.25, 0.7]];
+  const meer = 2 - Number(el("aantal").value);
+  let gekozen = [];
+  for (let soort = -1; soort < 3; soort++) {
+    for (const p of plekken) {
+      if (p.soort !== soort) continue;
+      const t = p.i / 100;
+      if (t < 2.4 || t > duur - 1.5) continue;
+      const lv = levelOp(t);
+      const kracht = piekBij(alles, p.i) / gemiddeld;
+      let grens = 0;
+      if (soort === 0) grens = 0.05 + Math.max(0, meer - 1);
+      if (soort > 0) grens = NODIG[lv][soort] * meer;
+      if (kracht < grens) continue;
+      let teDicht = false;
+      for (const g of gekozen) if (Math.abs(g.t - t) < MINSTENS[lv]) teDicht = true;
+      if (teDicht) continue;
+      gekozen.push({ t: t, i: p.i, kracht: kracht, soort: soort, bas: piekBij(laag, p.i) > piekBij(hoog, p.i) });
+    }
+  }
+  if (opStem) {
+    rij = rij.then(() => maakStemLos(mijnBeurt));
+    aiGelukt = await rij;
+    if (mijnBeurt !== beurt) return 0;
+    if (!aiGelukt) {
+      // geen AI: zoek dan maar in het hele liedje
+      stemVan = "";
+      stemKlank = await audio.decodeAudioData(await (await knipWav()).arrayBuffer());
+    }
+    gekozen = kiesStem(await zoekStem(), inhouden);
+  }
+  gekozen.sort((a, b) => a.t - b.t);
+
+  // bas = links, hoge tonen = rechts, maar nooit meer dan 2 keer dezelfde voet
+  const nieuw = [];
+  let vorigeVoet = "";
+  let opRij = 0;
+  let sindsDubbel = 0;
+  let houdVoet = "";
+  let houdTot = -1;
+  let laatste = -1;
+  for (const g of gekozen) {
+    // tijdens het inhouden doet alleen de andere voet mee, en rustig aan
+    if (g.t < houdTot + 0.15) {
+      if (opStem || levelOp(g.t) === 0 || g.t - laatste < 0.35) continue;
+      vorigeVoet = houdVoet === "L" ? "R" : "L";
+      opRij = 1;
+      laatste = g.t;
+      nieuw.push({ t: g.t, voet: vorigeVoet });
+      continue;
+    }
+    laatste = g.t;
+    let voet = g.bas ? "L" : "R";
+    if (voet === vorigeVoet && opRij >= 2) voet = voet === "L" ? "R" : "L";
+    opRij = voet === vorigeVoet ? opRij + 1 : 1;
+    vorigeVoet = voet;
+    sindsDubbel++;
+    const isDrop = dropBeats.some(d => Math.abs(d - g.i) < 12);
+    const dubbel = g.soort === 0 && g.kracht > 1.15 && sindsDubbel >= 8 && g.t > duur * 0.25;
+    if (inhouden[g.i]) {
+      houdVoet = voet;
+      houdTot = inhouden[g.i] / 100;
+      nieuw.push({ t: g.t, voet: voet, eind: houdTot });
+    } else if (dubbel || isDrop) {
+      nieuw.push({ t: g.t, voet: "L", dubbel: true }, { t: g.t, voet: "R", dubbel: true });
+      sindsDubbel = 0;
+    } else {
+      nieuw.push({ t: g.t, voet: voet });
+    }
+  }
+  if (mijnBeurt !== beurt) return 0;   // er is intussen iets anders gekozen
+  noten = nieuw;
+  drops = dropBeats.map(d => d / 100);
+  gevondenDrops = alleDrops.map(d => d / 100);
+  return Math.round(6000 / tempo);
+}
+
+// ---------- LIEDJE, AFSPELEN EN OPNEMEN ----------
+let gevondenDrops = [];   // alle drops in dit stukje (in seconden van de video)
+let weg = [];             // drops die jij hebt verwijderd (in seconden van het liedje)
+
+function isWeg(d) {
+  const plek = Number(el("start").value) + d;
+  return weg.some(w => Math.abs(w - plek) < 0.3);
+}
+
+// Lijstje met een knop per drop
+function toonDrops() {
+  el("dropKnop").hidden = gevondenDrops.length === 0;
+  if (gevondenDrops.length === 0) klap(false);
+  el("dropLijst").innerHTML = "";
+  for (const d of gevondenDrops) {
+    const regel = document.createElement("div");
+    regel.className = isWeg(d) ? "drop uit" : "drop";
+    const naam = document.createElement("span");
+    naam.textContent = "Drop op " + minuten(d);
+    const knop = document.createElement("button");
+    knop.className = "klein";
+    knop.textContent = isWeg(d) ? "Terugzetten" : "Verwijderen";
+    knop.setAttribute("aria-label", knop.textContent + ": drop op " + minuten(d));
+    knop.onclick = function () {
+      const plek = Number(el("start").value) + d;
+      if (isWeg(d)) weg = weg.filter(w => Math.abs(w - plek) >= 0.3);
+      else weg.push(plek);
+      opnieuw();
+    };
+    regel.append(naam, knop);
+    el("dropLijst").append(regel);
+  }
+}
+
+function klap(open) {
+  el("dropLijst").hidden = !open;
+  el("dropKnop").setAttribute("aria-expanded", open);
+}
+el("dropKnop").onclick = function () { klap(el("dropLijst").hidden); };
+
+let audio = null;
+let lied = null;
+let liedNummer = 0;       // gaat omhoog bij elk nieuw liedje
+let speler = null;
+let beginTijd = 0;
+let bezig = false;
+let recorder = null;
+let bestandsnaam = "video";
+
+function zeg(zin) { el("status").textContent = zin; }
+function minuten(s) {
+  return Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+}
+
+let beurt = 0;
+async function opnieuw() {
+  if (!lied) return;
+  stop();
+  const mijnBeurt = ++beurt;
+  el("start").max = Math.max(0, lied.duration - 10);
+  duur = Math.min(Number(el("lengte").value), lied.duration - Number(el("start").value));
+  el("startTekst").textContent = minuten(el("start").value);
+  el("afspelen").disabled = true;
+  el("opnemen").disabled = true;
+  zeg(el("volg").value === "stem" ? "Stem zoeken..." : "Beats zoeken...");
+  const bpm = await maakTegels(mijnBeurt);
+  if (mijnBeurt !== beurt) return;
+  el("afspelen").disabled = false;
+  el("opnemen").disabled = false;
+  toonDrops();
+  zeg("Klaar! " + noten.length + " tegels, " + noten.filter(n => n.eind).length + " keer inhouden, " + drops.length + (drops.length === 1 ? " drop, " : " drops, ") + bpm + " bpm."
+    + (el("volg").value === "stem" && !aiGelukt ? " Let op: de AI kon niet laden, dus de stem is minder precies. Heb je internet en open je dit in Chrome of Edge?" : ""));
+}
+
+el("bestand").onchange = async function () {
+  const f = this.files[0];
+  if (!f) return;
+  stop();
+  zeg("Liedje laden...");
+  if (!audio) audio = new AudioContext();
+  try {
+    lied = await audio.decodeAudioData(await f.arrayBuffer());
+  } catch (fout) {
+    zeg("Dit bestand kan ik niet lezen. Probeer een mp3 of wav.");
+    return;
+  }
+  if (lied.duration < 8) {
+    lied = null;
+    zeg("Dit liedje is te kort. Kies er een van minstens 8 seconden.");
+    return;
+  }
+  liedNummer++;
+  weg = [];
+  bestandsnaam = f.name.replace(/\.[^.]+$/, "");
+  el("liedNaam").textContent = f.name;
+  el("titel").value = bestandsnaam;
+  el("start").value = 0;
+  opnieuw();
+};
+for (const id of ["volg", "lengte", "level", "start", "aantal"]) el(id).onchange = opnieuw;
+el("start").oninput = function () { el("startTekst").textContent = minuten(this.value); };
+
+async function speel(opname) {
+  stop();
+  await audio.resume();
+  speler = audio.createBufferSource();
+  speler.buffer = lied;
+  const volume = audio.createGain();
+  speler.connect(volume);
+  volume.connect(audio.destination);
+  if (opname) startOpname(volume);
+  beginTijd = audio.currentTime + 0.1;
+  volume.gain.setValueAtTime(1, beginTijd + duur - 1);
+  volume.gain.linearRampToValueAtTime(0, beginTijd + duur);
+  speler.start(beginTijd, Number(el("start").value), duur);
+  bezig = true;
+  el("afspelen").textContent = "Stop";
+}
+
+function stop() {
+  if (speler) speler.stop();
+  speler = null;
+  bezig = false;
+  if (recorder) {
+    recorder.onstop = null;
+    recorder.stop();
+    recorder = null;
+    zeg("Opname gestopt.");
+  }
+  vrij(true);
+  el("afspelen").textContent = "Afspelen";
+}
+
+// Tijdens het opnemen kan je niets veranderen
+function vrij(aan) {
+  for (const id of ["bestand", "titel", "wereld", "volg", "lengte", "level", "start", "aantal"]) el(id).disabled = !aan;
+  if (lied) el("opnemen").disabled = !aan;
+  for (const knop of document.querySelectorAll(".klein")) knop.disabled = !aan;
+}
+
+function startOpname(volume) {
+  const uitgang = audio.createMediaStreamDestination();
+  volume.connect(uitgang);
+  const beeld = canvas.captureStream(60);
+  beeld.addTrack(uitgang.stream.getAudioTracks()[0]);
+  const soorten = [
+    "video/mp4;codecs=avc1.64002A,mp4a.40.2",
+    "video/mp4;codecs=avc1.42E02A,mp4a.40.2",
+    "video/mp4;codecs=avc1.64002A,opus",
+    "video/mp4;codecs=avc1.42E02A,opus",
+    "video/mp4",
+    "video/webm;codecs=vp9,opus",
+    "video/webm"
+  ];
+  const soort = soorten.find(s => MediaRecorder.isTypeSupported(s));
+  const stukken = [];
+  recorder = new MediaRecorder(beeld, { mimeType: soort, videoBitsPerSecond: 14000000, audioBitsPerSecond: 192000 });
+  recorder.ondataavailable = e => stukken.push(e.data);
+  recorder.onstop = function () {
+    const eind = soort.startsWith("video/mp4") ? ".mp4" : ".webm";
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob(stukken, { type: soort.split(";")[0] }));
+    link.download = bestandsnaam + " voetjes" + eind;
+    link.click();
+    if (eind === ".mp4") zeg("Klaar! Je mp4 staat bij je downloads.");
+    else zeg("Klaar! Deze browser kan geen mp4 maken, dus het is een webm. Probeer Chrome of Edge voor mp4.");
+  };
+  recorder.start();
+  vrij(false);
+}
+
+el("afspelen").onclick = function () {
+  if (bezig) stop();
+  else speel(false);
+};
+el("opnemen").onclick = function () { speel(true); };
+
+// ---------- TEKENLUS ----------
+function lus() {
+  if (bezig) {
+    let t = audio.currentTime - beginTijd;
+    if (!recorder) t -= audio.outputLatency || 0;   // koptelefoon loopt soms iets achter
+    teken(t);
+    if (recorder) {
+      zeg("Bezig met opnemen: " + minuten(Math.max(0, t)) + " van " + minuten(duur) + ". Laat dit tabblad open staan.");
+    }
+    if (t >= duur) {
+      const klaar = recorder;
+      recorder = null;
+      stop();
+      if (klaar) klaar.stop();
+    }
+  } else {
+    teken(lied ? 2.4 : performance.now() / 1000 % 40 + 1);
+  }
+  requestAnimationFrame(lus);
+}
+
+// voorbeeld zolang er nog geen liedje is
+for (let i = 0; i < 80; i++) {
+  noten.push({ t: i * 0.6, voet: i % 2 === 0 ? "L" : "R" });
+  if (i % 9 === 5) noten[i].eind = i * 0.6 + 1;
+}
+document.fonts.load("50px Lilita").then(lus, lus);
+</script>
+</body>
+</html>
